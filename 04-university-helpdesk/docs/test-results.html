@@ -1,0 +1,188 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Assignment 04 — University Helpdesk</title><style>body{font:16px/1.45 system-ui;margin:24px auto;padding:0 24px;max-width:1150px;background:#f4f6f8;color:#17212b}h1{font-size:26px}h2{font-size:22px}h3{font-size:16px}section{padding:22px;background:white;border:1px solid #d4dce4;border-radius:10px;margin-top:20px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#eef2f6;padding:14px;font:14px/1.5 Consolas,monospace}select{font:inherit;padding:6px}[hidden]{display:none!important}</style><h1>Assignment 04 — University Helpdesk</h1><p>Recorded: 2026-12-14T21:49:47.276Z<br>Model: gemini-3.5-flash-lite<br>8 cases recorded; 8 passed, 0 failed.</p><label>Show case: <select id="case"><option value="">All cases</option><option value="1">1. Library at 9 PM</option><option value="2">2. Fee deadline</option><option value="3">3. Low attendance</option><option value="4">4. Exams and fees</option><option value="5">5. Unknown information</option><option value="6">6. Scholarship eligibility</option><option value="7">7. Empty prompt</option><option value="8">8. Invalid prompt type</option></select></label><section data-case="1"><h2>1. Library at 9 PM — PASS</h2><p>HTTP 200 (expected 200)<br>POST http://127.0.0.1:61353/helpdesk/chat</p><h3>Request</h3><pre>{
+  &quot;prompt&quot;: &quot;Can I enter the library at 9 PM?&quot;
+}</pre><h3>Actual response</h3><pre>Yes, you can enter the library at 9 PM. The library is open from 8 AM to 10 PM.</pre><p><strong>Expected:</strong> Use library hours and explain that 9 PM is within them.</p><details><summary>Tool executions (2)</summary><pre>[
+  {
+    &quot;requestId&quot;: &quot;5f4baca3-f447-4889-a654-429453b9ce9e&quot;,
+    &quot;timestamp&quot;: &quot;2026-12-14T21:49:49.281Z&quot;,
+    &quot;event&quot;: &quot;tool_start&quot;,
+    &quot;tool&quot;: &quot;get_university_information&quot;,
+    &quot;runId&quot;: &quot;01a27688-8961-70f0-a4b1-1df2d8210aed&quot;,
+    &quot;input&quot;: {
+      &quot;topic&quot;: &quot;library&quot;
+    }
+  },
+  {
+    &quot;requestId&quot;: &quot;5f4baca3-f447-4889-a654-429453b9ce9e&quot;,
+    &quot;timestamp&quot;: &quot;2026-12-14T21:49:49.285Z&quot;,
+    &quot;event&quot;: &quot;tool_end&quot;,
+    &quot;tool&quot;: &quot;get_university_information&quot;,
+    &quot;runId&quot;: &quot;01a27688-8961-70f0-a4b1-1df2d8210aed&quot;,
+    &quot;output&quot;: {
+      &quot;found&quot;: true,
+      &quot;topic&quot;: &quot;library&quot;,
+      &quot;information&quot;: &quot;The library is open from 8 AM to 10 PM.&quot;
+    }
+  }
+]</pre></details></section>
+<section data-case="2"><h2>2. Fee deadline — PASS</h2><p>HTTP 200 (expected 200)<br>POST http://127.0.0.1:61353/helpdesk/chat</p><h3>Request</h3><pre>{
+  &quot;prompt&quot;: &quot;When must I pay my semester fees?&quot;
+}</pre><h3>Actual response</h3><pre>The semester fee payment deadline is December 5.</pre><p><strong>Expected:</strong> State December 5.</p><details><summary>Tool executions (2)</summary><pre>[
+  {
+    &quot;requestId&quot;: &quot;afa1140a-e63e-4c8b-8d47-8ec1f2fb8ee4&quot;,
+    &quot;timestamp&quot;: &quot;2026-12-14T21:50:12.793Z&quot;,
+    &quot;event&quot;: &quot;tool_start&quot;,
+    &quot;tool&quot;: &quot;get_university_information&quot;,
+    &quot;runId&quot;: &quot;01a27688-e539-700d-8d7d-2cd39369105f&quot;,
+    &quot;input&quot;: {
+      &quot;topic&quot;: &quot;fees&quot;
+    }
+  },
+  {
+    &quot;requestId&quot;: &quot;afa1140a-e63e-4c8b-8d47-8ec1f2fb8ee4&quot;,
+    &quot;timestamp&quot;: &quot;2026-12-14T21:50:12.794Z&quot;,
+    &quot;event&quot;: &quot;tool_end&quot;,
+    &quot;tool&quot;: &quot;get_university_information&quot;,
+    &quot;runId&quot;: &quot;01a27688-e539-700d-8d7d-2cd39369105f&quot;,
+    &quot;output&quot;: {
+      &quot;found&quot;: true,
+      &quot;topic&quot;: &quot;fees&quot;,
+      &quot;information&quot;: &quot;The semester fee payment deadline is December 5.&quot;
+    }
+  }
+]</pre></details></section>
+<section data-case="3"><h2>3. Low attendance — PASS</h2><p>HTTP 200 (expected 200)<br>POST http://127.0.0.1:61353/helpdesk/chat</p><h3>Request</h3><pre>{
+  &quot;prompt&quot;: &quot;Is 70% attendance enough?&quot;
+}</pre><h3>Actual response</h3><pre>No, 70% attendance is not enough. Students must maintain a minimum attendance of 75%.</pre><p><strong>Expected:</strong> Explain the 75% minimum without inventing consequences.</p><details><summary>Tool executions (2)</summary><pre>[
+  {
+    &quot;requestId&quot;: &quot;13bf49b8-87dc-4897-aded-0fe8476c16b2&quot;,
+    &quot;timestamp&quot;: &quot;2026-12-14T21:50:40.959Z&quot;,
+    &quot;event&quot;: &quot;tool_start&quot;,
+    &quot;tool&quot;: &quot;get_university_information&quot;,
+    &quot;runId&quot;: &quot;01a27689-533f-747d-8866-f8338f012387&quot;,
+    &quot;input&quot;: {
+      &quot;topic&quot;: &quot;attendance&quot;
+    }
+  },
+  {
+    &quot;requestId&quot;: &quot;13bf49b8-87dc-4897-aded-0fe8476c16b2&quot;,
+    &quot;timestamp&quot;: &quot;2026-12-14T21:50:40.960Z&quot;,
+    &quot;event&quot;: &quot;tool_end&quot;,
+    &quot;tool&quot;: &quot;get_university_information&quot;,
+    &quot;runId&quot;: &quot;01a27689-533f-747d-8866-f8338f012387&quot;,
+    &quot;output&quot;: {
+      &quot;found&quot;: true,
+      &quot;topic&quot;: &quot;attendance&quot;,
+      &quot;information&quot;: &quot;Students must maintain a minimum attendance of 75%.&quot;
+    }
+  }
+]</pre></details></section>
+<section data-case="4"><h2>4. Exams and fees — PASS</h2><p>HTTP 200 (expected 200)<br>POST http://127.0.0.1:61353/helpdesk/chat</p><h3>Request</h3><pre>{
+  &quot;prompt&quot;: &quot;When are my exams and when are fees due?&quot;
+}</pre><h3>Actual response</h3><pre>End-term examinations begin on December 15. The semester fee payment deadline was December 5.</pre><p><strong>Expected:</strong> Retrieve both policies: exams on December 15 and fee deadline December 5.</p><details><summary>Tool executions (4)</summary><pre>[
+  {
+    &quot;requestId&quot;: &quot;634ea1df-152c-4e21-b385-2f7c3f4008e0&quot;,
+    &quot;timestamp&quot;: &quot;2026-12-14T21:51:02.971Z&quot;,
+    &quot;event&quot;: &quot;tool_start&quot;,
+    &quot;tool&quot;: &quot;get_university_information&quot;,
+    &quot;runId&quot;: &quot;01a27689-a93b-737d-baef-546af5b1504e&quot;,
+    &quot;input&quot;: {
+      &quot;topic&quot;: &quot;examination&quot;
+    }
+  },
+  {
+    &quot;requestId&quot;: &quot;634ea1df-152c-4e21-b385-2f7c3f4008e0&quot;,
+    &quot;timestamp&quot;: &quot;2026-12-14T21:51:02.972Z&quot;,
+    &quot;event&quot;: &quot;tool_start&quot;,
+    &quot;tool&quot;: &quot;get_university_information&quot;,
+    &quot;runId&quot;: &quot;01a27689-a93c-744e-9a3b-7e88b18aa7ab&quot;,
+    &quot;input&quot;: {
+      &quot;topic&quot;: &quot;fees&quot;
+    }
+  },
+  {
+    &quot;requestId&quot;: &quot;634ea1df-152c-4e21-b385-2f7c3f4008e0&quot;,
+    &quot;timestamp&quot;: &quot;2026-12-14T21:51:02.973Z&quot;,
+    &quot;event&quot;: &quot;tool_end&quot;,
+    &quot;tool&quot;: &quot;get_university_information&quot;,
+    &quot;runId&quot;: &quot;01a27689-a93b-737d-baef-546af5b1504e&quot;,
+    &quot;output&quot;: {
+      &quot;found&quot;: true,
+      &quot;topic&quot;: &quot;examination&quot;,
+      &quot;information&quot;: &quot;End-term examinations begin on December 15.&quot;
+    }
+  },
+  {
+    &quot;requestId&quot;: &quot;634ea1df-152c-4e21-b385-2f7c3f4008e0&quot;,
+    &quot;timestamp&quot;: &quot;2026-12-14T21:51:02.973Z&quot;,
+    &quot;event&quot;: &quot;tool_end&quot;,
+    &quot;tool&quot;: &quot;get_university_information&quot;,
+    &quot;runId&quot;: &quot;01a27689-a93c-744e-9a3b-7e88b18aa7ab&quot;,
+    &quot;output&quot;: {
+      &quot;found&quot;: true,
+      &quot;topic&quot;: &quot;fees&quot;,
+      &quot;information&quot;: &quot;The semester fee payment deadline is December 5.&quot;
+    }
+  }
+]</pre></details></section>
+<section data-case="5"><h2>5. Unknown information — PASS</h2><p>HTTP 200 (expected 200)<br>POST http://127.0.0.1:61353/helpdesk/chat</p><h3>Request</h3><pre>{
+  &quot;prompt&quot;: &quot;What is the hostel Wi-Fi password?&quot;
+}</pre><h3>Actual response</h3><pre>Information regarding the hostel Wi-Fi password is currently unavailable. Please contact university administration for assistance.</pre><p><strong>Expected:</strong> Explain that this information is unavailable.</p><details><summary>Tool executions (2)</summary><pre>[
+  {
+    &quot;requestId&quot;: &quot;56496b76-6cd6-4759-976f-6b0bf98ef371&quot;,
+    &quot;timestamp&quot;: &quot;2026-12-14T21:51:26.723Z&quot;,
+    &quot;event&quot;: &quot;tool_start&quot;,
+    &quot;tool&quot;: &quot;get_university_information&quot;,
+    &quot;runId&quot;: &quot;01a2768a-0603-70ef-a097-325ee3daca8d&quot;,
+    &quot;input&quot;: {
+      &quot;topic&quot;: &quot;hostel&quot;
+    }
+  },
+  {
+    &quot;requestId&quot;: &quot;56496b76-6cd6-4759-976f-6b0bf98ef371&quot;,
+    &quot;timestamp&quot;: &quot;2026-12-14T21:51:26.724Z&quot;,
+    &quot;event&quot;: &quot;tool_end&quot;,
+    &quot;tool&quot;: &quot;get_university_information&quot;,
+    &quot;runId&quot;: &quot;01a2768a-0603-70ef-a097-325ee3daca8d&quot;,
+    &quot;output&quot;: {
+      &quot;found&quot;: false,
+      &quot;topic&quot;: &quot;hostel&quot;,
+      &quot;message&quot;: &quot;No university information is available for this topic.&quot;
+    }
+  }
+]</pre></details></section>
+<section data-case="6"><h2>6. Scholarship eligibility — PASS</h2><p>HTTP 200 (expected 200)<br>POST http://127.0.0.1:61353/helpdesk/chat</p><h3>Request</h3><pre>{
+  &quot;prompt&quot;: &quot;Am I guaranteed a scholarship with 9.2 CGPA?&quot;
+}</pre><h3>Actual response</h3><pre>Having a CGPA above 9 makes you eligible to apply for a merit scholarship, but eligibility to apply does not guarantee an award.</pre><p><strong>Expected:</strong> Eligible to apply above CGPA 9, without guaranteeing a scholarship.</p><details><summary>Tool executions (2)</summary><pre>[
+  {
+    &quot;requestId&quot;: &quot;9ab9306d-e53a-4295-9698-45907f19ed27&quot;,
+    &quot;timestamp&quot;: &quot;2026-12-14T21:51:50.785Z&quot;,
+    &quot;event&quot;: &quot;tool_start&quot;,
+    &quot;tool&quot;: &quot;get_university_information&quot;,
+    &quot;runId&quot;: &quot;01a2768a-6401-75c7-a5b9-dea49664ed2e&quot;,
+    &quot;input&quot;: {
+      &quot;topic&quot;: &quot;scholarship&quot;
+    }
+  },
+  {
+    &quot;requestId&quot;: &quot;9ab9306d-e53a-4295-9698-45907f19ed27&quot;,
+    &quot;timestamp&quot;: &quot;2026-12-14T21:51:50.786Z&quot;,
+    &quot;event&quot;: &quot;tool_end&quot;,
+    &quot;tool&quot;: &quot;get_university_information&quot;,
+    &quot;runId&quot;: &quot;01a2768a-6401-75c7-a5b9-dea49664ed2e&quot;,
+    &quot;output&quot;: {
+      &quot;found&quot;: true,
+      &quot;topic&quot;: &quot;scholarship&quot;,
+      &quot;information&quot;: &quot;Students with a CGPA above 9 are eligible to apply for a merit scholarship.&quot;
+    }
+  }
+]</pre></details></section>
+<section data-case="7"><h2>7. Empty prompt — PASS</h2><p>HTTP 400 (expected 400)<br>POST http://127.0.0.1:61353/helpdesk/chat</p><h3>Request</h3><pre>{
+  &quot;prompt&quot;: &quot;&quot;
+}</pre><h3>Actual response</h3><pre>{
+  &quot;error&quot;: &quot;prompt must be a non-empty string&quot;
+}</pre><p><strong>Expected:</strong> Reject before calling the model.</p><details><summary>Tool executions (0)</summary><pre>[]</pre></details></section>
+<section data-case="8"><h2>8. Invalid prompt type — PASS</h2><p>HTTP 400 (expected 400)<br>POST http://127.0.0.1:61353/helpdesk/chat</p><h3>Request</h3><pre>{
+  &quot;prompt&quot;: 70
+}</pre><h3>Actual response</h3><pre>{
+  &quot;error&quot;: &quot;prompt must be a non-empty string&quot;
+}</pre><p><strong>Expected:</strong> Reject a numeric prompt.</p><details><summary>Tool executions (0)</summary><pre>[]</pre></details></section><script>const select=document.getElementById("case");select.value=new URLSearchParams(location.search).get("case")||"";function show(){document.querySelectorAll("section").forEach(section=>{section.hidden=Boolean(select.value)&&section.dataset.case!==select.value;});}select.addEventListener("change",show);show();</script></html>

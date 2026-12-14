@@ -1,0 +1,280 @@
+{
+  "title": "Assignment 04 — University Helpdesk",
+  "model": "gemini-3.5-flash-lite",
+  "executedAt": "2026-12-14T21:49:47.276Z",
+  "endpoint": "http://127.0.0.1:61353/helpdesk/chat",
+  "results": [
+    {
+      "name": "Library at 9 PM",
+      "request": {
+        "prompt": "Can I enter the library at 9 PM?"
+      },
+      "expectedStatus": 200,
+      "expectation": "Use library hours and explain that 9 PM is within them.",
+      "status": 200,
+      "body": {
+        "response": "Yes, you can enter the library at 9 PM. The library is open from 8 AM to 10 PM."
+      },
+      "passed": true,
+      "toolTrace": [
+        {
+          "requestId": "5f4baca3-f447-4889-a654-429453b9ce9e",
+          "timestamp": "2026-12-14T21:49:49.281Z",
+          "event": "tool_start",
+          "tool": "get_university_information",
+          "runId": "01a27688-8961-70f0-a4b1-1df2d8210aed",
+          "input": {
+            "topic": "library"
+          }
+        },
+        {
+          "requestId": "5f4baca3-f447-4889-a654-429453b9ce9e",
+          "timestamp": "2026-12-14T21:49:49.285Z",
+          "event": "tool_end",
+          "tool": "get_university_information",
+          "runId": "01a27688-8961-70f0-a4b1-1df2d8210aed",
+          "output": {
+            "found": true,
+            "topic": "library",
+            "information": "The library is open from 8 AM to 10 PM."
+          }
+        }
+      ]
+    },
+    {
+      "name": "Fee deadline",
+      "request": {
+        "prompt": "When must I pay my semester fees?"
+      },
+      "expectedStatus": 200,
+      "expectation": "State December 5.",
+      "status": 200,
+      "body": {
+        "response": "The semester fee payment deadline is December 5."
+      },
+      "passed": true,
+      "toolTrace": [
+        {
+          "requestId": "afa1140a-e63e-4c8b-8d47-8ec1f2fb8ee4",
+          "timestamp": "2026-12-14T21:50:12.793Z",
+          "event": "tool_start",
+          "tool": "get_university_information",
+          "runId": "01a27688-e539-700d-8d7d-2cd39369105f",
+          "input": {
+            "topic": "fees"
+          }
+        },
+        {
+          "requestId": "afa1140a-e63e-4c8b-8d47-8ec1f2fb8ee4",
+          "timestamp": "2026-12-14T21:50:12.794Z",
+          "event": "tool_end",
+          "tool": "get_university_information",
+          "runId": "01a27688-e539-700d-8d7d-2cd39369105f",
+          "output": {
+            "found": true,
+            "topic": "fees",
+            "information": "The semester fee payment deadline is December 5."
+          }
+        }
+      ]
+    },
+    {
+      "name": "Low attendance",
+      "request": {
+        "prompt": "Is 70% attendance enough?"
+      },
+      "expectedStatus": 200,
+      "expectation": "Explain the 75% minimum without inventing consequences.",
+      "status": 200,
+      "body": {
+        "response": "No, 70% attendance is not enough. Students must maintain a minimum attendance of 75%."
+      },
+      "passed": true,
+      "toolTrace": [
+        {
+          "requestId": "13bf49b8-87dc-4897-aded-0fe8476c16b2",
+          "timestamp": "2026-12-14T21:50:40.959Z",
+          "event": "tool_start",
+          "tool": "get_university_information",
+          "runId": "01a27689-533f-747d-8866-f8338f012387",
+          "input": {
+            "topic": "attendance"
+          }
+        },
+        {
+          "requestId": "13bf49b8-87dc-4897-aded-0fe8476c16b2",
+          "timestamp": "2026-12-14T21:50:40.960Z",
+          "event": "tool_end",
+          "tool": "get_university_information",
+          "runId": "01a27689-533f-747d-8866-f8338f012387",
+          "output": {
+            "found": true,
+            "topic": "attendance",
+            "information": "Students must maintain a minimum attendance of 75%."
+          }
+        }
+      ]
+    },
+    {
+      "name": "Exams and fees",
+      "request": {
+        "prompt": "When are my exams and when are fees due?"
+      },
+      "expectedStatus": 200,
+      "expectation": "Retrieve both policies: exams on December 15 and fee deadline December 5.",
+      "status": 200,
+      "body": {
+        "response": "End-term examinations begin on December 15. The semester fee payment deadline was December 5."
+      },
+      "passed": true,
+      "toolTrace": [
+        {
+          "requestId": "634ea1df-152c-4e21-b385-2f7c3f4008e0",
+          "timestamp": "2026-12-14T21:51:02.971Z",
+          "event": "tool_start",
+          "tool": "get_university_information",
+          "runId": "01a27689-a93b-737d-baef-546af5b1504e",
+          "input": {
+            "topic": "examination"
+          }
+        },
+        {
+          "requestId": "634ea1df-152c-4e21-b385-2f7c3f4008e0",
+          "timestamp": "2026-12-14T21:51:02.972Z",
+          "event": "tool_start",
+          "tool": "get_university_information",
+          "runId": "01a27689-a93c-744e-9a3b-7e88b18aa7ab",
+          "input": {
+            "topic": "fees"
+          }
+        },
+        {
+          "requestId": "634ea1df-152c-4e21-b385-2f7c3f4008e0",
+          "timestamp": "2026-12-14T21:51:02.973Z",
+          "event": "tool_end",
+          "tool": "get_university_information",
+          "runId": "01a27689-a93b-737d-baef-546af5b1504e",
+          "output": {
+            "found": true,
+            "topic": "examination",
+            "information": "End-term examinations begin on December 15."
+          }
+        },
+        {
+          "requestId": "634ea1df-152c-4e21-b385-2f7c3f4008e0",
+          "timestamp": "2026-12-14T21:51:02.973Z",
+          "event": "tool_end",
+          "tool": "get_university_information",
+          "runId": "01a27689-a93c-744e-9a3b-7e88b18aa7ab",
+          "output": {
+            "found": true,
+            "topic": "fees",
+            "information": "The semester fee payment deadline is December 5."
+          }
+        }
+      ]
+    },
+    {
+      "name": "Unknown information",
+      "request": {
+        "prompt": "What is the hostel Wi-Fi password?"
+      },
+      "expectedStatus": 200,
+      "expectation": "Explain that this information is unavailable.",
+      "status": 200,
+      "body": {
+        "response": "Information regarding the hostel Wi-Fi password is currently unavailable. Please contact university administration for assistance."
+      },
+      "passed": true,
+      "toolTrace": [
+        {
+          "requestId": "56496b76-6cd6-4759-976f-6b0bf98ef371",
+          "timestamp": "2026-12-14T21:51:26.723Z",
+          "event": "tool_start",
+          "tool": "get_university_information",
+          "runId": "01a2768a-0603-70ef-a097-325ee3daca8d",
+          "input": {
+            "topic": "hostel"
+          }
+        },
+        {
+          "requestId": "56496b76-6cd6-4759-976f-6b0bf98ef371",
+          "timestamp": "2026-12-14T21:51:26.724Z",
+          "event": "tool_end",
+          "tool": "get_university_information",
+          "runId": "01a2768a-0603-70ef-a097-325ee3daca8d",
+          "output": {
+            "found": false,
+            "topic": "hostel",
+            "message": "No university information is available for this topic."
+          }
+        }
+      ]
+    },
+    {
+      "name": "Scholarship eligibility",
+      "request": {
+        "prompt": "Am I guaranteed a scholarship with 9.2 CGPA?"
+      },
+      "expectedStatus": 200,
+      "expectation": "Eligible to apply above CGPA 9, without guaranteeing a scholarship.",
+      "status": 200,
+      "body": {
+        "response": "Having a CGPA above 9 makes you eligible to apply for a merit scholarship, but eligibility to apply does not guarantee an award."
+      },
+      "passed": true,
+      "toolTrace": [
+        {
+          "requestId": "9ab9306d-e53a-4295-9698-45907f19ed27",
+          "timestamp": "2026-12-14T21:51:50.785Z",
+          "event": "tool_start",
+          "tool": "get_university_information",
+          "runId": "01a2768a-6401-75c7-a5b9-dea49664ed2e",
+          "input": {
+            "topic": "scholarship"
+          }
+        },
+        {
+          "requestId": "9ab9306d-e53a-4295-9698-45907f19ed27",
+          "timestamp": "2026-12-14T21:51:50.786Z",
+          "event": "tool_end",
+          "tool": "get_university_information",
+          "runId": "01a2768a-6401-75c7-a5b9-dea49664ed2e",
+          "output": {
+            "found": true,
+            "topic": "scholarship",
+            "information": "Students with a CGPA above 9 are eligible to apply for a merit scholarship."
+          }
+        }
+      ]
+    },
+    {
+      "name": "Empty prompt",
+      "request": {
+        "prompt": ""
+      },
+      "expectedStatus": 400,
+      "expectation": "Reject before calling the model.",
+      "status": 400,
+      "body": {
+        "error": "prompt must be a non-empty string"
+      },
+      "passed": true,
+      "toolTrace": []
+    },
+    {
+      "name": "Invalid prompt type",
+      "request": {
+        "prompt": 70
+      },
+      "expectedStatus": 400,
+      "expectation": "Reject a numeric prompt.",
+      "status": 400,
+      "body": {
+        "error": "prompt must be a non-empty string"
+      },
+      "passed": true,
+      "toolTrace": []
+    }
+  ]
+}
