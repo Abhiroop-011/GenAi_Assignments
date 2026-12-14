@@ -1,0 +1,304 @@
+{
+  "executedAt": "2026-12-14T21:13:43.413Z",
+  "events": [
+    {
+      "requestId": "ea2aa3ef-8fa6-4e54-80eb-f679031db05b",
+      "tool": "tavily_search",
+      "timestamp": "2026-12-14T21:13:48.555Z",
+      "event": "tool_start",
+      "runId": "01a27667-910b-723b-b72f-25b88874ecd8",
+      "query": "Frontend Developer fresher jobs skills requirements India 2026"
+    },
+    {
+      "requestId": "ea2aa3ef-8fa6-4e54-80eb-f679031db05b",
+      "tool": "tavily_search",
+      "timestamp": "2026-12-14T21:13:50.294Z",
+      "event": "tool_end",
+      "runId": "01a27667-910b-723b-b72f-25b88874ecd8",
+      "query": "Frontend Developer fresher jobs skills requirements India 2026",
+      "resultCount": 5,
+      "urls": [
+        "https://www.glassdoor.com/Job/frontend-developer-fresher-jobs-SRCH_IM1070_KO0,26.htm",
+        "https://www.glassdoor.co.in/Job/india-fresher-front-end-developer-fresher-jobs-SRCH_IL.0,5_IN115_KO6,41.htm",
+        "https://devhives.in/blog/study-tips/skills-required-front-end-developer-fresher-india-10-week",
+        "https://www.eventbeep.com/en/career-guides/frontend-developer-salary-in-india",
+        "https://jobion.in/career-guide/frontend-developer-fresher"
+      ],
+      "results": [
+        {
+          "title": "6 frontend developer fresher Jobs in Mumbai, India, December 2026 | Glassdoor",
+          "url": "https://www.glassdoor.com/Job/frontend-developer-fresher-jobs-SRCH_IM1070_KO0,26.htm",
+          "content": "- Bling Square EventsTechnical AssociateIndia₹2,000 - ₹4,000 (Employer provided)Easy ApplyKnowledge of Git or browser developer tools is an added advantage. Understanding of UI/UX and responsive web design. Stipend: Up to ₹4,000 per month.&hellip;Skills: Website Maintenance, Website Management, CSS, Git, JavaScript\nIndia\n\nIs your resume a good match?\n\nUse AI to find out how well the skills on your resume fit this job description.\n\nResponsibilities: [...] \n- JavaScript\n- React.js\n- Node.js / Express.js\n- REST API Development\n- MongoDB or SQL/MySQL\n- Linux / Ubuntu\n- Git / GitHub\n- Basic debugging and troubleshooting\n- Willingness to learn and work on real application development tasks\nPreferred Skills\n- Flutter / Dart\n- Kotlin / Android Development\n- Python\n- Docker\n- Linux server administration\n- CI/CD and application deployment\n- Open-source software configuration\n- AI-assisted coding tools\nCandidate Requirements [...] \n- Freshers and recent graduates are welcome.\n- Must have basic practical knowledge of full-stack development and Linux.\n- Should have developed at least one working web/mobile application with backend or database integration.\n- Candidates with multiple completed projects, GitHub repositories, or deployed applications will be preferred."
+        },
+        {
+          "title": "134 fresher front end developer fresher jobs in India, December 2026 | Glassdoor",
+          "url": "https://www.glassdoor.co.in/Job/india-fresher-front-end-developer-fresher-jobs-SRCH_IL.0,5_IN115_KO6,41.htm",
+          "content": "- Asset Online Private limitedFront End Developer India₹2L - ₹3L(Employer provided)Easy ApplyStrong understanding of responsive design, cross-browser compatibility, accessibility, and UI consistency. Design and develop interactive dashboards, forms,……Skills: CSS, Bootstrap, Git, Figma, TypeScript 24h [...] \n- Strong understanding of programming fundamentals, including variables, data types, loops, functions, OOP concepts, and data structures.\n- Hands-on experience in developing at least one web or mobile application or practical project.\n- Good knowledge of HTML, CSS, JavaScript, and responsive web design.\n- Understanding of front-end development concepts and API integration.\n- Ability to understand requirements, analyze problems, and develop logical solutions. [...] \n- Familiarity with AI-powered coding tools and the ability to use them effectively for coding, debugging, and problem-solving.\n- Good analytical, observation, and problem-solving skills.\n- Ability to learn new technologies quickly and adapt to different project requirements.\n- Attention to detail and commitment to writing quality code.\n- Good communication skills and ability to work collaboratively.\nPreferred Technical Skills"
+        },
+        {
+          "title": "Skills Required for Frontend Developer Fresher in 2026",
+          "url": "https://devhives.in/blog/study-tips/skills-required-front-end-developer-fresher-india-10-week",
+          "content": "# Frontend Developer Skills for Freshers: A 10-Week Roadmap\nLanding a frontend developer job in India takes more than HTML and a little JavaScript. This 10-week roadmap walks you through HTML, CSS, JavaScript, React, TypeScript, and Next.js, with a project and salary payoff for each step.\n\nA staircase of ten steps leading up to a flag, symbolizing the ten-week roadmap to a frontend developer job. [...] Spend 10 weeks on the roadmap.sh skill list in order: web basics, JavaScript, React, then TypeScript and Next.js. Indian fresher frontend offers sit at ₹3-6 LPA, according to Palify and Uncodemy, and employers now expect more than React basics. Each week below has one clear target and one project you can show on GitHub. The plan assumes about 3-4 hours a day; if classes take most of your time, stretch it to 14 weeks and move Next.js until after your first applications. [...] \n\n## Weeks 1-2: Web basics and responsive design\nStart with HTML and CSS plus responsive layout, because every other frontend skill sits on top of them. The roadmap.sh frontend roadmap puts these first too, and I follow its skill list for the whole plan.\n\nWeek 1 is semantic HTML. Use"
+        },
+        {
+          "title": "Frontend Developer Salary in India 2026 — Fresher to Senior | EventBeep",
+          "url": "https://www.eventbeep.com/en/career-guides/frontend-developer-salary-in-india",
+          "content": "# Frontend Developer Salary in India (2026): Complete Guide\n## Skills That Raise a Frontend Developer's Salary\n- JavaScript & TypeScript\n- React / Next.js\n- HTML & modern CSS\n- State management & performance\n- Responsive & accessible UI\n- Git, testing & build tools\n- Design-to-code (Figma) literacy\n## How to Become a Frontend Developerin India\n1. 1\nMaster HTML, CSS, JS\n   \n   Build strong fundamentals before reaching for frameworks.\n2. 2\nLearn React (and Next.js)\n   \n   React is the dominant frontend skill in Indian hiring.\n3. 3"
+        },
+        {
+          "title": "Frontend Developer Fresher Career Guide India 2026 — Salary, Interview & Resume | Jobion | Jobion",
+          "url": "https://jobion.in/career-guide/frontend-developer-fresher",
+          "content": "# Who Can Apply?\nCompanies hiring Frontend Developer in India look at education, basic skills, and attitude — not only marks from big colleges.\n- 12th pass with computer interest (rare for dev — usually degree/diploma preferred)\n- Diploma / B.Tech / BCA / MCA students and graduates\n- Self-taught candidates with projects or bootcamp certificates\n- Internship students in final year [...] \n# What Companies Expect From Freshers\n- Write clean notes on what you learned each week.\n- Accept code review feedback without taking it personally.\n- Basic Git and Google search skills are expected.\n- Come on time — late coming is noticed quickly in Indian offices and sites.\n- Follow dress code (formal/semi-formal for office; uniform where provided).\n- Keep mobile phone use limited during work hours.\n- Respect seniors and ask doubts instead of hiding mistakes. [...] \n# Skills Required for Frontend Developer\n## Basic Skills\n- HTML\n- CSS\n### Technical Skills\n- JavaScript\n- React\n- Responsive Design\n### Optional Advantage Skills\n- Git"
+        }
+      ]
+    },
+    {
+      "requestId": "f1426d88-4831-49fd-818c-ae8f4744e054",
+      "tool": "tavily_search",
+      "timestamp": "2026-12-14T21:14:14.836Z",
+      "event": "tool_start",
+      "runId": "01a27667-f7b4-76c1-9e6f-4101f9386f4c",
+      "query": "backend developer fresher job requirements skills India 2026"
+    },
+    {
+      "requestId": "f1426d88-4831-49fd-818c-ae8f4744e054",
+      "tool": "tavily_search",
+      "timestamp": "2026-12-14T21:14:15.741Z",
+      "event": "tool_end",
+      "runId": "01a27667-f7b4-76c1-9e6f-4101f9386f4c",
+      "query": "backend developer fresher job requirements skills India 2026",
+      "resultCount": 5,
+      "urls": [
+        "https://internshala.com/jobs/it-backend-developer-fresher-jobs",
+        "https://www.switchly.in/backend-engineer-jobs-for-freshers-india",
+        "https://insideedge.club/roadmaps/backend-developer",
+        "https://www.glassdoor.co.in/Job/india-fresher-backend-developer-jobs-SRCH_IL.0,5_IN115_KO6,31.htm",
+        "https://www.cloudvyn.com/jobs/backend-developer"
+      ],
+      "results": [
+        {
+          "title": "41 IT & Backend Developer - Fresher Jobs in Mar 2026 | Internshala",
+          "url": "https://internshala.com/jobs/it-backend-developer-fresher-jobs",
+          "content": "# 41 IT & Backend Developer - Fresher Jobs\n## Start applying to the latest IT & Backend Developer - Fresher job vacancies at leading companies in India below.\n### IT & Backend Developer - Fresher\nSupport automation tasks using Python scripts and cron jobs and automation tools (n8n etc.) 5. Maintain version control using Git and GitHub Collaboration and Technical Support: 1. Work with senior developers on project tasks 2. Assist in managing Linux environments and server configurations 3. Support cloud exposure (AWS EC2 / S3 basics) 4. Assist with NGINX configurations and SSL renewals (Certbot) 5. Help troubleshoot internal technical issues Qualifications: 1. [...] Bachelor’s degree in Computer Science / IT (completed or final year) 2. 0–6 months experience (internship acceptable) 3. Basic knowledge of Python and JavaScript 4. Understanding of REST APIs and databases 5. Ability to work effectively in a remote team environment 6. Strong learning mindset and problem-solving ability Preferred Skills: 1. Exposure to Flask or NodeJS 2.  Familiarity with React (basic exposure is a plus) 3. Basic understanding of Linux commands 4."
+        },
+        {
+          "title": "Backend Engineer Jobs for Freshers in India 2026 | Switchly",
+          "url": "https://www.switchly.in/backend-engineer-jobs-for-freshers-india",
+          "content": "# Your First Backend Engineer Job Doesn't Have to Come From a Referral\n## Frequently Asked Questions\n### What do I need to qualify for a fresher backend engineer job?\nStrong CS fundamentals, at least one deployed project touching a real database and API (not just a tutorial clone), and familiarity with one backend stack (Node.js, Python, Java, or Go). A GitHub profile with real commit history matters more than a long resume at this level."
+        },
+        {
+          "title": "Backend Developer Roadmap 2026: Skills, Languages & Path | InsideEdge",
+          "url": "https://insideedge.club/roadmaps/backend-developer",
+          "content": "# Backend developer skills\nBackend developer skills go beyond knowing one language. Companies hiring freshers in India look for a solid set of fundamentals that this roadmap covers in order:\n- Soft skills matter too: reading other people's code, writing clear docs and explaining trade-offs in reviews and interviews. [...] \n# Backend developer job description\nA backend developer job description in India, for fresher and junior roles, usually asks for a mix of the following:\n- Design, build and maintain REST APIs used by web and mobile apps\n- Write clean, tested server-side code in Node.js, Java, Python or a similar language\n- Design database schemas and write efficient SQL or NoSQL queries\n- Implement authentication, authorisation and input validation [...] \n- Debug production issues, improve slow queries and add caching where needed\n- Work with frontend developers, testers and product managers on new features\n- Use Git, code reviews, Docker and CI/CD pipelines in daily work\n- Good to have: cloud experience (AWS, Azure or GCP), message queues and system design basics"
+        },
+        {
+          "title": "289 fresher backend developer jobs in India, December 2026 | Glassdoor",
+          "url": "https://www.glassdoor.co.in/Job/india-fresher-backend-developer-jobs-SRCH_IL.0,5_IN115_KO6,31.htm",
+          "content": "Skills: Express.js, GitHub, Software testing, Debugging 30d+\n- Innvocon Learning Solution LogoInnvocon Learning Solution5.0MERN Stack Developer - Fresher Jaipur₹4L(Employer provided)Easy Apply\n  - Basic knowledge of browser developer tools.\n  - Work with REST APIs and integrate frontend and backend components.\n  - Write clean, maintainable, and reusable code.\nSkills: Node.js, CSS, Git, MongoDB, Quality control 27d [...] \n- UpsurgeSoftware Engineer - QA & Development (fresher) Jaipur₹25,000(Employer provided)Easy Apply\n  - Basic knowledge of browser developer tools.\n  - Work with REST APIs and integrate frontend and backend components.\n  - Write clean, maintainable, and reusable code.\nSkills: Node.js, CSS, Git, MongoDB, Quality control 16d\n- Technologies Byte CrestPHP Web Developer Pune₹12,000 - ₹53,000(Employer provided)Easy Apply [...] \nSkills: Website Maintenance, Performance tuning, CSS, MongoDB, PostgreSQL 30d+\n- SuperLabs LogoSuperLabs3.9Backend Developer Intern India₹3,000 - ₹5,000(Employer provided)Easy Apply\n  - Learn and implement backend development best practices.\n  - Knowledge of Git and GitHub is an added advantage.\n  - Understanding of REST APIs and backend fundamentals.\nSkills: Authentication, Node.js, MongoDB, Java, SQL 6d\n- codevernElectron developer intern Remote₹5,000(Employer provide"
+        },
+        {
+          "title": "Auto Apply Backend Developer Jobs for Freshers in India (2026) | Cloudvyn",
+          "url": "https://www.cloudvyn.com/jobs/backend-developer",
+          "content": "# Auto Apply Backend Developer (Node.js / Java / Go / Python) Jobs in India\n## Required Skills for Backend Developer\nNode.jsExpress / NestJSJava Spring BootPostgreSQLMongoDBRedisREST & GraphQLDocker\n\nCloudvyn ATS automatically verifies your resume for these core technical keywords prior to submission.\n### Typical Interview Rounds\n- API Design & Live Coding\n- Database Modeling & Query Optimization\n- System Architecture & Scalability\n- HR"
+        }
+      ]
+    },
+    {
+      "requestId": "6acedc65-f870-49e7-bc90-dd0d518d9403",
+      "tool": "tavily_search",
+      "timestamp": "2026-12-14T21:14:48.610Z",
+      "event": "tool_start",
+      "runId": "01a27668-7ba2-705c-b452-556ca962cb23",
+      "query": "AI Engineer entry level requirements job market India 2026"
+    },
+    {
+      "requestId": "6acedc65-f870-49e7-bc90-dd0d518d9403",
+      "tool": "tavily_search",
+      "timestamp": "2026-12-14T21:14:49.648Z",
+      "event": "tool_end",
+      "runId": "01a27668-7ba2-705c-b452-556ca962cb23",
+      "query": "AI Engineer entry level requirements job market India 2026",
+      "resultCount": 5,
+      "urls": [
+        "https://aitechnews.in/how-to-become-ai-engineer-in-india-2026-career-guide",
+        "https://aiiispune.org/blogs/how-ai-engineers-are-hired-india-2026",
+        "https://www.kaam.work/blog/do-you-need-a-computer-science-degree-to-get-hired-for-ai-roles-in-india",
+        "https://www.scaler.com/topics/is-ai-engineering-good-career-india",
+        "https://blog.huntingcube.ai/machine-learning-generative-ai-engineer-jobs-india-2026"
+      ],
+      "results": [
+        {
+          "title": "How to Become AI Engineer in India 2026: ₹5-70L Salaries, 12-Month Roadmap [Complete Career Guide] - AI Tech News",
+          "url": "https://aitechnews.in/how-to-become-ai-engineer-in-india-2026-career-guide",
+          "content": "# The AI Job Market Reality in India: March 2026\nThe salary distribution breaks down predictably by role and experience. Entry-level positions—machine learning engineer, junior data scientist, AI software engineer—typically offer ₹5-12 lakh annually. These roles involve implementing existing models, running experiments designed by senior engineers, and maintaining inference pipelines. They require solid Python skills, understanding of scikit-learn and basic neural networks, and ability to work with data. [...] These roles require 5+ years experience, published research or significant open-source contributions, and track record of shipping AI products.\n\nThe shift from 2025 to 2026 shows traditional IT services companies reducing AI hiring while startups and product companies accelerate. TCS alone cut 23,460 jobs in FY26 as it pivoted to an AI-first delivery model, while Wipro slashed its fresher hiring guidance to 7,500-8,000. [...] This creates opportunity for people entering the field. Unlike 2020-2022 when Infosys and TCS hired thousands of freshers into “AI roles” that turned out to be basic automation scripting, 2026’s AI jobs involve real AI work. The trade-off: companies evaluate candidates much more rigorously. Portfolio and practical skills matter infinitely more than degrees or certificates.\n\n## Do You Need a Computer Science Degree?\n\nNo, but the path without one requires stronger portfolio evidence."
+        },
+        {
+          "title": "How AI Engineers Are Being Hired in India in 2026 — Skills, Salaries & Top Companies",
+          "url": "https://aiiispune.org/blogs/how-ai-engineers-are-hired-india-2026",
+          "content": "# How AI Engineers Are Being Hired in India in 2026 — and What Skills They Actually Need\n## The Typical AI Career Path\n### Year 0 — Graduation\nB.Sc. AI & ML Graduate with project portfolio, certifications, and internship experience.\n\n### Years 1–2\n\nJunior AI Engineer working on production projects and building specialization.\n\n### Years 3–5\n\nML Engineer or GenAI Specialist leading development initiatives.\n\n### Years 6–10\n\nSenior AI Engineer or AI Architect designing enterprise-scale AI systems.\n\n### Years 10+\n\nPrincipal AI Scientist, AI Director, or AI Startup Founder. [...] See How the B.Sc. AI & ML Programme Builds These Skills →\n\n## How Freshers Can Get Hired\n\n### 1. Build Real Projects\n\nCreate 3–5 substantial AI projects that solve practical problems and showcase them on GitHub.\n\n### 2. Earn Industry Certifications\n\nTensorFlow, AWS Machine Learning, and Google Cloud certifications help validate skills.\n\n### 3. Participate in Kaggle Competitions\n\nKaggle rankings and competition performance strengthen your profile. [...] \n## Frequently Asked Questions\n### What qualifications do I need to become an AI engineer in India?\nMost AI engineering roles require a degree in Computer Science, AI, or a related field, along with strong Python skills, machine learning knowledge, and practical projects.\n\n### What is the starting salary for an AI engineer fresher in India?\n\nFreshers can expect salaries between ₹6–10 LPA at service companies and ₹10–15 LPA at product companies and startups."
+        },
+        {
+          "title": "Do You Need a CS Degree to Get AI Jobs in India? The 2026 Answer",
+          "url": "https://www.kaam.work/blog/do-you-need-a-computer-science-degree-to-get-hired-for-ai-roles-in-india",
+          "content": "# How to Get a Job in AI in India: What Has Changed in 2026\n## AI Roles Where How to Get a Job in AI Without a Degree Is Genuinely Achievable\nBuilding production applications on top of foundation models: RAG pipelines, chatbot systems, document intelligence tools, AI-powered automations. The core ai engineer requirements for these roles in 2026 are Python proficiency, LLM API experience (OpenAI, Anthropic, Gemini), vector database knowledge, prompt engineering discipline, and a portfolio of shipped applications. [...] \n## The AI Engineer Requirements That Actually Get Non-Degree Candidates Hired\nPython proficiency , the baseline ai engineer requirement. Hiring managers want candidates who can write clean, functional code that works in a production environment. This does not mean perfect algorithmic performance. It means readable code, proper error handling, awareness of async patterns for I/O-bound AI applications, and the ability to debug systematically rather than guess.\n\nDemonstrated portfolio projects , the core ai engineer requirement for non-degree candidates. [...] The single most important ai engineer requirement for non-degree candidates, and arguably for all candidates, is a portfolio of projects that solved real problems. Not tutorials completed, not courses taken, not Kaggle competitions participated in. Projects that were conceived, built, deployed somewhere real, and iterated based on feedback. Three to four projects of this quality are a stronger signal than a credential."
+        },
+        {
+          "title": "Is AI Engineering a Good Career in India? (Salary, Jobs & Reality Check for 2026\\)",
+          "url": "https://www.scaler.com/topics/is-ai-engineering-good-career-india",
+          "content": "# Is AI Engineering a Good Career in India? Salary, Jobs & Reality Check (2026)\n## The Job Market Reality (Demand, Supply & Role Types)\n### What “AI Engineer” Actually Means in India (2026)\nMany startups and global capability centers in India are hiring for generative AI jobs in India, especially for internal automation tools, chat-based assistants, and AI copilots.\n\nBut here’s the important part:\n\nMost GenAI/LLM roles are not entry-level.\n\nCompanies expect:\n* Strong ML fundamentals\n* Experience working with real datasets\n* Understanding of model behavior and evaluation\n* Deployment experience [...] \n* 2+ years of experience\n* Strong Python\n* Knowledge of ML frameworks\n* Ability to deploy models\nSo, if you are a fresher, it’s best to start looking for volunteering projects, bootcamps, building your portfolio, and just saying yes to the opportunities that can help you learn and grow in this field.\n3) “AI Engineer” (Rebranded Software Engineer)"
+        },
+        {
+          "title": "Machine Learning & Gen AI Engineer Jobs in India 2026",
+          "url": "https://blog.huntingcube.ai/machine-learning-generative-ai-engineer-jobs-india-2026",
+          "content": "# Entry-Level Opportunities & Career Starters\n## Launching Your Career: AI ML Engineer Jobs for Freshers\nFreshers enter through:\n- Internships\n- Junior data engineer roles\n- ML support teams\nAI ML Engineer Jobs for Freshers require:\n- Python\n- Statistics\n- Basic ML\n- GitHub projects\n### How to Secure a Machine Learning Internship 2026\n\nA good internship profile includes:\n- Kaggle competitions\n- Open-source contributions\n- End-to-end ML pipelines\n- Blog posts explaining projects [...] \n\n## Breaking into the Field: Entry Level Machine Learning Jobs\nEntry-level roles test:\n- Problem-solving\n- Data cleaning\n- Model training\n- Communication skills\nThe focus is on learning ability, not perfection.\n\n## Seniority & Leadership in AI\n\n### Scaling Your Expertise: Responsibilities in Senior ML Engineer Jobs\n\nSenior engineers:\n- Design architectures\n- Mentor teams\n- Review models\n- Own performance metrics"
+        }
+      ]
+    },
+    {
+      "requestId": "a7eb0770-dd14-4161-9eb2-07c8c3f490ad",
+      "tool": "tavily_search",
+      "timestamp": "2026-12-14T21:15:19.528Z",
+      "event": "tool_start",
+      "runId": "01a27668-f468-7699-8b1b-b945ed1ab08a",
+      "query": "Junior Backend Developer job requirements Germany Node.js Express MongoDB"
+    },
+    {
+      "requestId": "a7eb0770-dd14-4161-9eb2-07c8c3f490ad",
+      "tool": "tavily_search",
+      "timestamp": "2026-12-14T21:15:20.747Z",
+      "event": "tool_end",
+      "runId": "01a27668-f468-7699-8b1b-b945ed1ab08a",
+      "query": "Junior Backend Developer job requirements Germany Node.js Express MongoDB",
+      "resultCount": 5,
+      "urls": [
+        "https://in.indeed.com/q-backend-developer-node-js-express-jobs.html",
+        "https://app.qureos.com/jobs/backend-developer-mongodb-express-nodejs-1765918718843",
+        "https://djinni.co/jobs/784495-node-js-backend-developer-strong-junior-middl",
+        "https://zerotoonesearch.com/jobs/backend-developer-node-js-z21-1379000138769409?city=Hong+Kong",
+        "https://de.indeed.com/q-junior-backend-developer-node-js-jobs.html"
+      ],
+      "results": [
+        {
+          "title": "700 Backend Developer Node Js Express Job Vacancies | Indeed",
+          "url": "https://in.indeed.com/q-backend-developer-node-js-express-jobs.html",
+          "content": "# backend developer node js express jobs\n## Key Responsibilities\n### Design and build\nRESTful APIs and GraphQL endpoints using NodeJS and NestJS framework, implementing clean architecture patterns and ensuring optimal performance for high-traffic applications.\n\n### Create efficient database\n\nSchemas, write optimized queries, and implement database migrations using MongoDB, PostgreSQL, or MySQL while ensuring data integrity and security. [...] \n## Requirements\n### Strong command of JavaScript\nES6+ and TypeScript, understanding of asynchronous programming, promises, async/await, and modern JavaScript development patterns.\n\n### Proficiency working with databases\n\n(MongoDB, PostgreSQL, MySQL), experience with ORMs like TypeORM, Mongoose, or Prisma, and understanding of database optimization techniques. [...] \n\n### Extensive experience building\nRESTful APIs, understanding of HTTP protocols, status codes, and experience integrating third-party APIs and services into backend applications.\n\n### Basic understanding of cloud\n\nPlatforms (AWS, Azure, GCP), containerization concepts (Docker), and deployment processes for Node.js applications in production environments."
+        },
+        {
+          "title": "Digital Bee Studio hiring Backend Developer (MongoDB · Express · Node.js) · Qureos",
+          "url": "https://app.qureos.com/jobs/backend-developer-mongodb-express-nodejs-1765918718843",
+          "content": "# Backend Developer (MongoDB · Express · Node.js)\nPosted 12 months ago\n\nJob expired\n\n## About the role\n\nDigital Bee Studio is looking for a Backend Developer with strong expertise in MongoDB, Express, and Node.js to join our team. If you’re passionate about building scalable backend systems and robust APIs, we’d love to hear from you.\n\nWhat You’ll Do:\n\n\\- Develop and maintain backend services using Node.js and Express.js.\n\n\\- Design, implement, and manage databases using MongoDB.\n\n\\- Build secure, scalable RESTful APIs. [...] \\- Collaborate with frontend and mobile teams to support application development.\n\n\\- Optimize backend performance, security, and scalability.\n\nWhat We’re Looking For:\n\n\\- 3–5 years of backend development experience.\n\n\\- Strong proficiency in MongoDB, Express.js, and Node.js.\n\n\\- Good understanding of REST APIs and Git.\n\n\\- Excellent problem-solving and communication skills.\n\nNice to Have:\n\n\\- Familiarity with React or React Native.\n\n\\- Experience with AWS, Docker, or CI/CD pipelines."
+        },
+        {
+          "title": "Node.js Backend Developer (Strong Junior-Middle) at Come Back Agency – Djinni",
+          "url": "https://djinni.co/jobs/784495-node-js-backend-developer-strong-junior-middl",
+          "content": "# Node.js Backend Developer (Strong Junior-Middle) Offline\nIf you're passionate about building scalable backend systems and have experience with Node.js, Express, Sequelize, Socket.io, and databases like Redis, PostgreSQL, and MongoDB, we’d love to hear from you!  \nUS schedule. Working hours from 04:00 pm to 00:00 am EET;Key Responsibilities: [...] \n- Develop and maintain server-side applications using Node.js and Express.js\n- Design and optimize database systems with PostgreSQL, Redis, and MongoDB\n- Implement RESTful APIs and ensure secure, scalable integration\n- Build real-time features using Socket.io\n- Work with file upload/processing mechanisms (e.g., Multer or similar) [...] \nUS schedule. Working hours from 04:00 pm to 00:00 am EET;Key Responsibilities:\n- Work with microservices architecture for scalable system design\n- Use Docker for containerization and deployment consistency\n- Deploy and manage services on AWS or other cloud platforms\n- Maintain and update technical documentationRequirements:\n- 1+ year of proven experience in backend development with Node.js\n- Strong experience with Express.js and Sequelize or other ORMs"
+        },
+        {
+          "title": "Backend Developer Node.js in München | Zero to One Search",
+          "url": "https://zerotoonesearch.com/jobs/backend-developer-node-js-z21-1379000138769409?city=Hong+Kong",
+          "content": "# Junior Software Developer\nOur client is an European payment platform for mobility, fuel, EV charging, car washes, and fleet payments. It operates across 14 European countries with 1.5M+ acceptance points and is backed by companies such as Mastercard, Mercedes-Benz, bp, and AXA.\n\nLocation: Germany, Munich (remote)\n\nType of contract: Permanent, full-time.​\n\nTech Stack: Node.js / TypeScript, NestJS, Microservices, Kafka or event-driven systems, Kubernetes / Docker, GCP or cloud-native experience."
+        },
+        {
+          "title": "Junior Backend Developer Node Js Jobs | Jetzt 25 offene Stellen finden | Indeed",
+          "url": "https://de.indeed.com/q-junior-backend-developer-node-js-jobs.html",
+          "content": "# junior backend developer node js Jobs\n  - 2+ years of experience as a backend developer.\n  - Strong proficiency with Node.js/Scala or any backend language.\n  - Writing reusable, testable, and efficient code.\n<!--THE END-->\n  - Alle Herdius Jobs anzeigen – Jobs in Home Office – Back End Developer Jobs - Home Office\n  - Gehalt-Suche: Backend Developer Gehälter in Home Office\n- 2+ years of experience as a\n- 42DigitalSolutions GmbHHybrides Arbeiten [...] \n  - Gestalte gemeinsam mit unserem Bereich die Digitalisierung und Automatisierung der IT Compliance-Prozesse von Morgen durch den Einsatz von SAP-Technologien und…\n- KayzenBerlin\n  - Basic understanding of backend technologies.\n  - Take ownership of your features across frontend and backend.\n  - The person should have expertise in modern frameworks…\n<!--THE END--> [...] \n## Damit überzeugst du uns\n- Ein abgeschlossenes Studium oder eine vergleichbare Ausbildung im IT-Bereich und 1-2 Jahre Erfahrung in der Softwareentwicklung\n- Erfahrung mit Versionsverwaltungstools (z.B. Git)\n- Mehrjährige Erfahrung in JavaScript im Backend-Bereich (node.js)\n- sichere Kenntnisse im Umgang mit TypeScript"
+        }
+      ]
+    },
+    {
+      "requestId": "a1d36bcd-9f62-499e-a8cd-cc26d46a6217",
+      "tool": "tavily_search",
+      "timestamp": "2026-12-14T21:15:48.414Z",
+      "event": "tool_start",
+      "runId": "01a27669-653d-706a-8887-427c9f3a3890",
+      "query": "Data Analyst fresher job requirements India 2026 skills"
+    },
+    {
+      "requestId": "a1d36bcd-9f62-499e-a8cd-cc26d46a6217",
+      "tool": "tavily_search",
+      "timestamp": "2026-12-14T21:15:50.660Z",
+      "event": "tool_end",
+      "runId": "01a27669-653d-706a-8887-427c9f3a3890",
+      "query": "Data Analyst fresher job requirements India 2026 skills",
+      "resultCount": 5,
+      "urls": [
+        "https://www.skillsitacademy.com/blog/data-analyst-salary-in-india-2026-fresher-to-senior",
+        "https://hexerhire.in/blog/data-analyst-fresher-jobs-2026",
+        "https://medium.com/@sadhviacademy/data-analyst-jobs-for-freshers-in-india-2026-eligibility-skills-and-how-to-apply-5b248ae3ecfe",
+        "https://www.glassdoor.co.in/Job/india-python-data-analyst-fresher-jobs-SRCH_IL.0,5_IN115_KO6,33.htm",
+        "https://growai.in/data-analytics-skills-that-every-fresher-must-have-in-2026"
+      ],
+      "results": [
+        {
+          "title": "Data Analyst Salary in India 2026: Fresher to Senior | Skills IT Academy",
+          "url": "https://www.skillsitacademy.com/blog/data-analyst-salary-in-india-2026-fresher-to-senior",
+          "content": "# Data Analyst Salary in India 2026: Fresher to Senior\n## Data Analyst Salary for Freshers in India\n### What skills can help freshers get a data analyst job?\n- Excel, including formulas, pivot tables, and data cleaning.\n- SQL for querying and analyzing databases.\n- Power BI or Tableau for dashboards and visual reporting.\n- Python fundamentals for data analysis.\n- Pandas and NumPy for working with datasets.\n- Basic statistics and analytical reasoning.\n- Data interpretation and business problem-solving.\n- Communication and presentation skills. [...] \nCandidates should also create projects that demonstrate how they clean data, identify patterns, build dashboards, and explain useful findings.\n\nA certificate may support a candidate's learning journey, but it does not guarantee employment or a specific salary. Employers may assess technical knowledge, problem-solving ability, project quality, and communication during the recruitment process."
+        },
+        {
+          "title": "Data Analyst Fresher Jobs in India (2026 Openings & Skill Requirements) | Hexer Hire",
+          "url": "https://hexerhire.in/blog/data-analyst-fresher-jobs-2026",
+          "content": "# Data Analyst Fresher Jobs in India (2026 Openings & Skill Requirements)\n## Skills Commonly Required for Data Analyst Freshers\n### SQL\nSQL is one of the most useful skills to have when applying for entry-level Data Analyst positions. Focus on practical querying rather than simply listing SQL on your resume.\n\n### Excel\n\nExcel remains relevant for reporting, data preparation and analysis. Pivot tables, lookup functions and basic data handling are useful areas to demonstrate. [...] \n\n### Power BI or Tableau\nMany analytics roles involve dashboards and data visualization. Current fresher listings include Power BI and Tableau among the tools used for reporting and visualization.\n\n### Python or R\n\nPython or R can strengthen a fresher profile, particularly for data cleaning and analysis. Current Bangalore listings mention basic Python or R knowledge. [...] \n## Frequently Asked Questions\n### Which skills are required for Data Analyst freshers?\nSQL, Excel, data analysis and visualization are common requirements. Depending on the employer, Power BI, Tableau, Python, R and data-cleaning skills may also be requested. Current Bangalore listings explicitly mention several of these tools."
+        },
+        {
+          "title": "Medium",
+          "url": "https://medium.com/@sadhviacademy/data-analyst-jobs-for-freshers-in-india-2026-eligibility-skills-and-how-to-apply-5b248ae3ecfe",
+          "content": "# Data Analyst Jobs for Freshers in India (2026): Eligibility, Skills and How to Apply\nIn 2026, aspiring data analysts should focus on building practical skills in Excel, SQL, Power BI, Python and data visualization, along with communication and problem-solving abilities. Learning these tools is only one part of the process; applying them to real-world projects can help demonstrate job readiness.\n\nThis guide explains how to find Data Analyst Jobs for Freshers, understand job eligibility, develop the right skills, prepare a resume and apply for entry-level opportunities in India. [...] \n3. What Skills Are Required for Data Analyst Jobs for Freshers?\nEmployers look for a combination of technical knowledge, analytical thinking and communication skills. Beginners do not necessarily need to master every tool before applying, but they should understand the requirements of their target roles.\n1. Excel [...] \nThe time required depends on your starting knowledge, study schedule, practice and the requirements of the jobs you want. A beginner could organize preparation into the following stages:\n\nStage\n\nSuggested focus\n\nStage 1\n\nExcel and basic statistics\n\nStage 2\n\nSQL fundamentals and querying practice\n\nStage 3\n\nPower BI or another visualization tool\n\nStage 4\n\nPython fundamentals, where relevant\n\nStage 5\n\nProjects, resume and portfolio\n\nStage 6\n\nInterview preparation and applications"
+        },
+        {
+          "title": "33 python data analyst fresher jobs in India, December 2026 | Glassdoor",
+          "url": "https://www.glassdoor.co.in/Job/india-python-data-analyst-fresher-jobs-SRCH_IL.0,5_IN115_KO6,33.htm",
+          "content": "- Bombay Snacking Company Pvt. LtdData Analyst Intern India₹8,000 - ₹10,000(Employer provided)Easy Apply\n  - Present data with clear charts and tables that management can read quickly.\n  - Help prepare data for presentations, client proposals and internal reviews.\nSkills: Statistics, Computer literacy, Basic math, Data structures, R 24h\n- MHTECHIN4.3Data Analyst Associate Pune₹3L - ₹8L(Glassdoor Est.) [...] \nSkills: Power BI, R, Tableau, SQL, Analysis skills 13d\n- Fireblaze Technologies LogoFireblaze Technologies4.1Data Analyst Ahmedabad₹20,000 - ₹30,000(Employer provided)\n  - Collaborate with cross-functional teams to understand business requirements and translate them into data solutions.\n  - Employment Type: Full-Time (Night Shift).\nSkills: Data modelling, Data mining, SQL, Requirements analysis, Clustering 30d+ [...] Skills: Power BI, Tableau, SQL, Analysis skills, Presentation skills 26d\n- Logical Soft LogoLogical SoftPython/Django Developer India₹8,000 - ₹15,000(Employer provided)Easy Apply\n  - \\Analyze data and implement data-driven solutions\\.\n  - \\Should have good Communication in English so that time to time Interview can be given for staffing solution…\nSkills: Performance tuning, Power BI, Azure, Data mining, CSS 30d+"
+        },
+        {
+          "title": "Data Analytics Skills Every Fresher Must Have in 2026",
+          "url": "https://growai.in/data-analytics-skills-that-every-fresher-must-have-in-2026",
+          "content": "# Data Analytics Skills That Every Fresher Must Have in 2026\n## Why Data Analytics Skills Matter More Than Your Degree in 2026\nIndia’s analytics job market is expected to have over 1.1 lakh unfilled roles through 2026. The gap isn’t a shortage of graduates — it’s a shortage of graduates with the right skills. That’s your opportunity.\n\nSkills-first hiring is rising\n\nTop companies now prioritise demonstrated skill over college pedigree for entry-level analytics roles.\n\nPortfolio beats certificates\n\nA strong GitHub portfolio with 3–5 real projects impresses recruiters more than a stack of certificates alone. [...] \n## Must-Have Technical Data Analytics Skills for Freshers\n### 1. SQL — The Single Most Important Data Analytics Skill\nIf you learn only one thing before applying for your first data analytics job, make it SQL. It appears in 95% of all data analyst job listings in India. No other skill comes close.\n\nSQL (Structured Query Language) is how analysts talk to databases. Every company stores its data somewhere — customer transactions, product usage, sales records, website clicks — and SQL is the tool you use to pull exactly what you need. [...] \n### 3. Data Visualisation — Power BI and Tableau\nPro tip: Build one dashboard using a public dataset (crime stats, IPL data, COVID trends — anything you find interesting) and post it on LinkedIn. Hiring managers notice this kind of initiative immediately.\n\n### 4. Excel and Google Sheets — Still Essential in 2026\n\nDespite the rise of Python and BI tools, Microsoft Excel remains one of the most-demanded skills for freshers entering data analytics. It appears in 88% of entry-level job listings — more than Python."
+        }
+      ]
+    },
+    {
+      "requestId": "b468e9f9-4978-400d-93ac-7dfe6c730dce",
+      "tool": "tavily_search",
+      "timestamp": "2026-12-14T21:16:18.285Z",
+      "event": "tool_start",
+      "runId": "01a27669-d9ec-739c-abd7-019c233570e4",
+      "query": "backend developer fresher job requirements India 2026 Nodejs JavaScript"
+    },
+    {
+      "requestId": "b468e9f9-4978-400d-93ac-7dfe6c730dce",
+      "tool": "tavily_search",
+      "timestamp": "2026-12-14T21:16:18.286Z",
+      "event": "tool_error",
+      "runId": "01a27669-d9ec-739c-abd7-019c233570e4",
+      "status": "unknown",
+      "reason": "Research failed without an upstream HTTP status"
+    },
+    {
+      "requestId": "b468e9f9-4978-400d-93ac-7dfe6c730dce",
+      "tool": "tavily_search",
+      "timestamp": "2026-12-14T21:16:21.809Z",
+      "event": "tool_start",
+      "runId": "01a27669-e7b1-733a-8bd4-98f0820c5a75",
+      "query": "junior backend developer skills India nodejs express mongodb"
+    },
+    {
+      "requestId": "b468e9f9-4978-400d-93ac-7dfe6c730dce",
+      "tool": "tavily_search",
+      "timestamp": "2026-12-14T21:16:21.810Z",
+      "event": "tool_error",
+      "runId": "01a27669-e7b1-733a-8bd4-98f0820c5a75",
+      "status": "unknown",
+      "reason": "Research failed without an upstream HTTP status"
+    },
+    {
+      "requestId": "b468e9f9-4978-400d-93ac-7dfe6c730dce",
+      "tool": "tavily_search",
+      "timestamp": "2026-12-14T21:16:24.959Z",
+      "event": "agent_error",
+      "stage": "answer_validation",
+      "searchStarted": true,
+      "status": "unknown",
+      "reason": "Final answer failed evidence or format checks"
+    }
+  ]
+}

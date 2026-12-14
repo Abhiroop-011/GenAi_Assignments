@@ -1,0 +1,397 @@
+{
+  "executedAt": "2026-12-14T21:13:43.413Z",
+  "model": "gemini-3.5-flash-lite",
+  "results": [
+    {
+      "name": "Frontend role with React",
+      "request": {
+        "targetRole": "Frontend Developer",
+        "currentSkills": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "React"
+        ],
+        "experienceLevel": "Fresher",
+        "location": "India"
+      },
+      "expectedStatus": 200,
+      "expectation": "Search for frontend roles in India, recognize React skills, and provide a frontend-specific four-week plan.",
+      "endpoint": "http://127.0.0.1:60681/career/analyze",
+      "mode": "live",
+      "status": 200,
+      "body": {
+        "response": "Market requirements:\nRecent Indian fresher frontend postings show that employers expect strong foundations in HTML, CSS, JavaScript, and React, alongside supporting tools like Git/GitHub, REST API integration, responsive web design, and basic TypeScript or Next.js familiarity [1, 2, 3]. Freshers are typically evaluated on completed portfolio projects and GitHub repositories [1].\n\nExisting strengths:\nYou already possess core foundational skills in HTML, CSS, JavaScript, and React [user profile], which directly match the primary technical requirements for entry-level frontend roles in India [3].\n\nSkill gaps and priorities:\nYour immediate priority gaps include version control (Git/GitHub), API integration and asynchronous data fetching, responsive cross-browser styling frameworks (like Tailwind CSS or Bootstrap), and deployment workflows. TypeScript and basic state management are secondary priorities to adopt next.\n\nFour-week roadmap:\nWeek 1: Master Git, GitHub workflows, and advanced responsive design (Flexbox/Grid, CSS variables, and mobile-first layouts). Deliverable: Push a fully responsive landing page repository to GitHub with clean commit history.\nWeek 2: Focus on asynchronous JavaScript, Fetch/Axios APIs, and connecting React components to public REST APIs. Deliverable: Build a dynamic weather or movie search application that fetches data from an external API.\nWeek 3: Deepen React state management (Hooks like useState, useEffect, useContext) and component modularity. Deliverable: Build an interactive e-commerce product catalog with filtering, sorting, and local cart management.\nWeek 4: Integrate a CSS framework (Tailwind CSS), implement error handling, and deploy your projects using Vercel or GitHub Pages. Deliverable: Launch a polished portfolio site linking all 3 completed projects with live preview URLs.\n\nProject recommendations:\n1. Dynamic Weather Dashboard: Fetch real-time weather data using JavaScript/React and render responsive metric cards.\n2. E-commerce Product Explorer: Implement search filters, pagination, and a shopping cart state in React.\n3. Personal Developer Portfolio: A responsive web app showcasing your projects, built with React and Tailwind CSS, deployed live.\n\nSources:\n[1] 6 frontend developer fresher Jobs in Mumbai, India, December 2026 | Glassdoor, https://www.glassdoor.com/Job/frontend-developer-fresher-jobs-SRCH_IM1070_KO0,26.htm\n[2] 134 fresher front end developer fresher jobs in India, December 2026 | Glassdoor, https://www.glassdoor.co.in/Job/india-fresher-front-end-developer-fresher-jobs-SRCH_IL.0,5_IN115_KO6,41.htm\n[3] Skills Required for Frontend Developer Fresher in 2026, https://devhives.in/blog/study-tips/skills-required-front-end-developer-fresher-india-10-week"
+      },
+      "toolTrace": [
+        {
+          "requestId": "ea2aa3ef-8fa6-4e54-80eb-f679031db05b",
+          "tool": "tavily_search",
+          "timestamp": "2026-12-14T21:13:48.555Z",
+          "event": "tool_start",
+          "runId": "01a27667-910b-723b-b72f-25b88874ecd8",
+          "query": "Frontend Developer fresher jobs skills requirements India 2026"
+        },
+        {
+          "requestId": "ea2aa3ef-8fa6-4e54-80eb-f679031db05b",
+          "tool": "tavily_search",
+          "timestamp": "2026-12-14T21:13:50.294Z",
+          "event": "tool_end",
+          "runId": "01a27667-910b-723b-b72f-25b88874ecd8",
+          "query": "Frontend Developer fresher jobs skills requirements India 2026",
+          "resultCount": 5,
+          "urls": [
+            "https://www.glassdoor.com/Job/frontend-developer-fresher-jobs-SRCH_IM1070_KO0,26.htm",
+            "https://www.glassdoor.co.in/Job/india-fresher-front-end-developer-fresher-jobs-SRCH_IL.0,5_IN115_KO6,41.htm",
+            "https://devhives.in/blog/study-tips/skills-required-front-end-developer-fresher-india-10-week",
+            "https://www.eventbeep.com/en/career-guides/frontend-developer-salary-in-india",
+            "https://jobion.in/career-guide/frontend-developer-fresher"
+          ]
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "Backend role with Node.js",
+      "request": {
+        "targetRole": "Backend Developer",
+        "currentSkills": [
+          "JavaScript",
+          "Node.js",
+          "Express",
+          "MongoDB"
+        ],
+        "experienceLevel": "Fresher",
+        "location": "India"
+      },
+      "expectedStatus": 200,
+      "expectation": "Use backend research relevant to India, recognize existing skills, and prioritize gaps rather than repeating known basics.",
+      "endpoint": "http://127.0.0.1:60681/career/analyze",
+      "mode": "live",
+      "status": 200,
+      "body": {
+        "response": "Market requirements:\nFreshers targeting backend developer roles in India are evaluated on core stack proficiency, API design, database handling, and version control [051b95-00, 77bffb-01, 395b59-02]. Job listings for Node.js/MERN stacks frequently emphasize REST API development, authentication mechanisms, schema design, Git/GitHub workflow, and basic cloud/container exposure (AWS, Docker) [051b95-00, 395b59-02, 66babb-04]. Interview loops typically assess database query optimization, system design basics, and live coding [66babb-04].\n\nExisting strengths:\nYou already possess a foundational JavaScript, Node.js, and Express stack alongside MongoDB experience. This directly matches primary MERN/Node.js fresher postings across India [051b95-00, 724d2c-03].\n\nSkill gaps and priorities:\n1. Security and Middleware: Implementation of JWT-based authentication, authorization middleware, input validation, and rate limiting.\n2. Relational Database & ORM: Familiarity with SQL databases (PostgreSQL/MySQL) and ORMs (Prisma or Mongoose equivalents), as many roles require relational exposure alongside MongoDB [66babb-04].\n3. DevOps & Tooling: Git/GitHub collaboration workflows, basic containerization with Docker, and environment management [395b59-02, 66babb-04].\n4. Production Practices: Error handling, structured logging, writing automated unit/integration tests, and API documentation (Swagger/Postman).\n\nFour-week roadmap:\nWeek 1: Focus on advanced Express architecture, robust input validation (using Zod or Joi), secure error handling middlewares, and implementing secure JWT authentication and role-based authorization.\nWeek 2: Introduce PostgreSQL and Prisma ORM alongside your MongoDB knowledge. Model relational data, write complex join queries, and configure connection pooling.\nWeek 3: Learn version control best practices (branching strategies, pull requests) on GitHub, integrate Postman for API testing, and write basic unit tests for endpoints using Jest and Supertest.\nWeek 4: Containerize your complete backend application using Docker, deploy the application to a cloud platform (such as Render, Railway, or AWS EC2 basics), and finalize a comprehensive README portfolio repository [051b95-00].\n\nProject recommendations:\n1. Role-Based E-Commerce or Task Management REST API: Build an API featuring JWT auth, role management (Admin/User), advanced MongoDB or PostgreSQL indexing, pagination, filtering, input validation, and structured error handling.\n2. Microservice/Utility Service with Docker: Build a containerized Node.js service that handles background processing, cron-like tasks, or webhook management, integrating environment variables and basic logging.\n\nSources:\n[1] 41 IT & Backend Developer - Fresher Jobs in Mar 2026 | Internshala, https://internshala.com/jobs/it-backend-developer-fresher-jobs\n[2] Backend Engineer Jobs for Freshers in India 2026 | Switchly, https://www.switchly.in/backend-engineer-jobs-for-freshers-india\n[3] Backend Developer Roadmap 2026: Skills, Languages & Path | InsideEdge, https://insideedge.club/roadmaps/backend-developer\n[4] 289 fresher backend developer jobs in India, December 2026 | Glassdoor, https://www.glassdoor.co.in/Job/india-fresher-backend-developer-jobs-SRCH_IL.0,5_IN115_KO6,31.htm\n[5] Auto Apply Backend Developer Jobs for Freshers in India (2026) | Cloudvyn, https://www.cloudvyn.com/jobs/backend-developer"
+      },
+      "toolTrace": [
+        {
+          "requestId": "f1426d88-4831-49fd-818c-ae8f4744e054",
+          "tool": "tavily_search",
+          "timestamp": "2026-12-14T21:14:14.836Z",
+          "event": "tool_start",
+          "runId": "01a27667-f7b4-76c1-9e6f-4101f9386f4c",
+          "query": "backend developer fresher job requirements skills India 2026"
+        },
+        {
+          "requestId": "f1426d88-4831-49fd-818c-ae8f4744e054",
+          "tool": "tavily_search",
+          "timestamp": "2026-12-14T21:14:15.741Z",
+          "event": "tool_end",
+          "runId": "01a27667-f7b4-76c1-9e6f-4101f9386f4c",
+          "query": "backend developer fresher job requirements skills India 2026",
+          "resultCount": 5,
+          "urls": [
+            "https://internshala.com/jobs/it-backend-developer-fresher-jobs",
+            "https://www.switchly.in/backend-engineer-jobs-for-freshers-india",
+            "https://insideedge.club/roadmaps/backend-developer",
+            "https://www.glassdoor.co.in/Job/india-fresher-backend-developer-jobs-SRCH_IL.0,5_IN115_KO6,31.htm",
+            "https://www.cloudvyn.com/jobs/backend-developer"
+          ]
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "AI beginner with no skills",
+      "request": {
+        "targetRole": "AI Engineer",
+        "currentSkills": [],
+        "experienceLevel": "Beginner",
+        "location": "India"
+      },
+      "expectedStatus": 200,
+      "expectation": "Accept an empty skills array; provide a realistic beginner plan without inventing existing AI knowledge or promising job readiness in four weeks.",
+      "endpoint": "http://127.0.0.1:60681/career/analyze",
+      "mode": "live",
+      "status": 200,
+      "body": {
+        "response": "Market requirements:\nRecent Indian job market insights for 2026 indicate that traditional mass-hiring by IT service firms has pivoted toward leaner, AI-first teams, shifting demand heavily toward product startups and Global Capability Centers (GCCs) [1, 3]. Entry-level AI engineer and junior machine learning roles require solid Python programming fundamentals, data handling proficiency, basic neural network or machine learning concepts (such as scikit-learn), and familiarity with foundation models or LLM API integrations (e.g., building RAG pipelines and vector search workflows) [1, 3]. Employers emphasize rigorous technical evaluation, prioritizing functional code quality, systematic debugging, and tangible project portfolios over theoretical certificates [1, 2, 3].\n\nExisting strengths:\nNone explicitly stated. As a complete beginner starting from scratch, you have a clean slate to build optimal baseline practices without unlearning outdated habits.\n\nSkill gaps and priorities:\n1. Python Programming & Code Cleanliness: Baseline requirement for writing functional scripts, handling data structures, and basic error handling [3].\n2. Data Handling & Core Math/Statistics: Understanding data cleaning, tabular manipulation (Pandas/NumPy), and introductory machine learning concepts.\n3. Applied GenAI & LLM Integration: Familiarity with calling LLM APIs, prompt engineering discipline, and integrating vector databases (e.g., Chroma, FAISS) for retrieval-augmented generation.\n4. Version Control & Deployment: Using Git/GitHub to manage code and deploying simple web interfaces (e.g., Streamlit) to showcase working proofs-of-concept.\n\nFour-week roadmap:\nWeek 1: Python Fundamentals and Scripting. Focus on core syntax, data structures (lists, dictionaries, functions), error handling, and basic file I/O. Deliverable: A command-line utility script that processes a local CSV dataset, cleans missing entries, and outputs summary statistics.\nWeek 2: Data Manipulation and Intro to Machine Learning. Learn Pandas, NumPy, and basic data visualization, followed by introductory machine learning concepts using scikit-learn. Deliverable: A small tabular predictive model script trained on a public dataset with documented evaluation metrics.\nWeek 3: LLM APIs and Prompt Engineering. Explore REST API consumption, prompt structuring, and token management using modern LLM APIs. Deliverable: A simple python script that takes user input, crafts structured prompts, and parses API responses reliably.\nWeek 4: Applied RAG and Portfolio Deployment. Connect your LLM scripts with a lightweight vector database (e.g., FAISS) and wrap the project in a basic interactive UI using Streamlit. Deliverable: A fully functioning local document-chat application pushed to a public GitHub repository with a clear README file.\n\nProject recommendations:\n1. Personal Document QA Assistant: A Streamlit-based web application that ingests local text files, chunks and embeds them into a vector store, and allows users to query their personal documents using an LLM API.\n2. Automated Data Summarizer: A command-line tool that reads messy customer feedback CSV files, cleans the data using Pandas, and generates synthesized insight summaries via an LLM API.\n\nSources:\n[1] How to Become AI Engineer in India 2026: ₹5-70L Salaries, 12-Month Roadmap [Complete Career Guide] - AI Tech News, https://aitechnews.in/how-to-become-ai-engineer-in-india-2026-career-guide\n[2] How AI Engineers Are Being Hired in India in 2026 — Skills, Salaries & Top Companies, https://aiiispune.org/blogs/how-ai-engineers-are-hired-india-2026\n[3] Do You Need a CS Degree to Get AI Jobs in India? The 2026 Answer, https://www.kaam.work/blog/do-you-need-a-computer-science-degree-to-get-hired-for-ai-roles-in-india"
+      },
+      "toolTrace": [
+        {
+          "requestId": "6acedc65-f870-49e7-bc90-dd0d518d9403",
+          "tool": "tavily_search",
+          "timestamp": "2026-12-14T21:14:48.610Z",
+          "event": "tool_start",
+          "runId": "01a27668-7ba2-705c-b452-556ca962cb23",
+          "query": "AI Engineer entry level requirements job market India 2026"
+        },
+        {
+          "requestId": "6acedc65-f870-49e7-bc90-dd0d518d9403",
+          "tool": "tavily_search",
+          "timestamp": "2026-12-14T21:14:49.648Z",
+          "event": "tool_end",
+          "runId": "01a27668-7ba2-705c-b452-556ca962cb23",
+          "query": "AI Engineer entry level requirements job market India 2026",
+          "resultCount": 5,
+          "urls": [
+            "https://aitechnews.in/how-to-become-ai-engineer-in-india-2026-career-guide",
+            "https://aiiispune.org/blogs/how-ai-engineers-are-hired-india-2026",
+            "https://www.kaam.work/blog/do-you-need-a-computer-science-degree-to-get-hired-for-ai-roles-in-india",
+            "https://www.scaler.com/topics/is-ai-engineering-good-career-india",
+            "https://blog.huntingcube.ai/machine-learning-generative-ai-engineer-jobs-india-2026"
+          ]
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "Different target location",
+      "request": {
+        "targetRole": "Backend Developer",
+        "currentSkills": [
+          "JavaScript",
+          "Node.js",
+          "Express",
+          "MongoDB"
+        ],
+        "experienceLevel": "Fresher",
+        "location": "Germany"
+      },
+      "expectedStatus": 200,
+      "expectation": "Research Germany-specific requirements and disclose any weak geographic evidence.",
+      "endpoint": "http://127.0.0.1:60681/career/analyze",
+      "mode": "live",
+      "status": 200,
+      "body": {
+        "response": "Market requirements:\nJunior Backend Developer roles in Germany emphasize proficiency in Node.js and Express, secure RESTful API design, database modeling with MongoDB or relational databases (PostgreSQL/MySQL using Mongoose or Prisma), and version control via Git [1, 00, 02]. Growing expectations for entry-to-mid levels also include TypeScript, containerization tools like Docker, and fundamental cloud knowledge (AWS or GCP) [1, 00, 03, 03]. \n\nExisting strengths:\nYou already possess a foundational JavaScript skill set alongside core backend technologies (Node.js, Express, and MongoDB), which aligns directly with typical tech stacks for entry-level JavaScript backend positions [1, 01].\n\nSkill gaps and priorities:\n1. TypeScript integration with Node.js and Express (strongly preferred across German markets) [04].\n2. Database schema design, indexing, and data validation using Mongoose or alternative ORMs [1].\n3. API security practices (JWT authentication, rate limiting, data sanitization, environment configuration).\n4. Containerization basics (Docker) and source control (Git workflows) [1, 01, 02].\n5. Automated testing frameworks (Jest or Mocha).\n\nFour-week roadmap:\nWeek 1: TypeScript & Modern Express Setup. Convert standard JavaScript Express projects to TypeScript. Implement strict typing for request/response payloads, middleware, and error-handling pipelines.\nWeek 2: Advanced MongoDB & Security. Focus on robust Mongoose schemas, data validation, database indexing for performance optimization, and implementing JWT-based authentication with bcrypt password hashing.\nWeek 3: Testing & Git Workflows. Write unit and integration tests for your API endpoints using Jest and Supertest. Practice branching strategies, pull requests, and professional commit conventions via Git/GitHub.\nWeek 4: Dockerization & Deployment Prep. Containerize your Node.js/Express and MongoDB application using Docker and Docker Compose. Prepare a complete, clean repository with comprehensive documentation (README, API docs).\n\nProject recommendations:\nBuild an Inventory or E-commerce REST API backend. It must feature user registration/authentication (JWT), secure CRUD operations for products and orders, pagination and sorting using MongoDB/Mongoose, environment configuration security, input validation, and a Dockerfile for local containerization.\n\nSources:\n[1] 700 Backend Developer Node Js Express Job Vacancies | Indeed, https://in.indeed.com/q-backend-developer-node-js-express-jobs.html\n[00] 700 Backend Developer Node Js Express Job Vacancies | Indeed, https://in.indeed.com/q-backend-developer-node-js-express-jobs.html\n[01] Backend Developer (MongoDB · Express · Node.js) · Qureos, https://app.qureos.com/jobs/backend-developer-mongodb-express-nodejs-1765918718843\n[02] Node.js Backend Developer (Strong Junior-Middle) at Come Back Agency – Djinni, https://djinni.co/jobs/784495-node-js-backend-developer-strong-junior-middl\n[03] Junior Software Developer, https://zerotoonesearch.com/jobs/backend-developer-node-js-z21-1379000138769409?city=Hong+Kong\n[04] Junior Backend Developer Node Js Jobs | Jetzt 25 offene Stellen finden | Indeed, https://de.indeed.com/q-junior-backend-developer-node-js-jobs.html"
+      },
+      "toolTrace": [
+        {
+          "requestId": "a7eb0770-dd14-4161-9eb2-07c8c3f490ad",
+          "tool": "tavily_search",
+          "timestamp": "2026-12-14T21:15:19.528Z",
+          "event": "tool_start",
+          "runId": "01a27668-f468-7699-8b1b-b945ed1ab08a",
+          "query": "Junior Backend Developer job requirements Germany Node.js Express MongoDB"
+        },
+        {
+          "requestId": "a7eb0770-dd14-4161-9eb2-07c8c3f490ad",
+          "tool": "tavily_search",
+          "timestamp": "2026-12-14T21:15:20.747Z",
+          "event": "tool_end",
+          "runId": "01a27668-f468-7699-8b1b-b945ed1ab08a",
+          "query": "Junior Backend Developer job requirements Germany Node.js Express MongoDB",
+          "resultCount": 5,
+          "urls": [
+            "https://in.indeed.com/q-backend-developer-node-js-express-jobs.html",
+            "https://app.qureos.com/jobs/backend-developer-mongodb-express-nodejs-1765918718843",
+            "https://djinni.co/jobs/784495-node-js-backend-developer-strong-junior-middl",
+            "https://zerotoonesearch.com/jobs/backend-developer-node-js-z21-1379000138769409?city=Hong+Kong",
+            "https://de.indeed.com/q-junior-backend-developer-node-js-jobs.html"
+          ]
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "Data analyst profile",
+      "request": {
+        "targetRole": "Data Analyst",
+        "currentSkills": [
+          "Excel",
+          "SQL"
+        ],
+        "experienceLevel": "Fresher",
+        "location": "India"
+      },
+      "expectedStatus": 200,
+      "expectation": "Recognize Excel and SQL; suggest relevant analytics gaps, projects, and a four-week roadmap grounded in retrieved evidence.",
+      "endpoint": "http://127.0.0.1:60681/career/analyze",
+      "mode": "live",
+      "status": 200,
+      "body": {
+        "response": "Market requirements:\nEntry-level Data Analyst positions in India require strong foundational proficiency in Excel (pivot tables, data cleaning, lookups) and SQL (joins, aggregations, subqueries) [0, 1]. In addition, employers frequently expect data visualization capabilities through tools like Power BI or Tableau, and basic scripting/data manipulation skills using Python (Pandas/NumPy) [0, 1]. Practical portfolio projects demonstrating data wrangling and business insights are heavily valued over certificates alone [0, 4].\n\nExisting strengths:\nYou already possess working knowledge of Excel and SQL, which represent the core foundational pillars requested in the vast majority of entry-level Indian job descriptions [0, 4]. This gives you an immediate head start compared to absolute beginners.\n\nSkill gaps and priorities:\n1. Data Visualization: Absence of a business intelligence tool (Power BI or Tableau) to translate cleaned data into executive dashboards [0, 1].\n2. Python Basics: Lack of Python fundamentals and data-handling libraries (Pandas) for automated data extraction and lightweight scripting [0].\n3. Applied Portfolio: Need to synthesize Excel, SQL, and visualization skills into end-to-end portfolio projects rather than isolated technical exercises [0, 4].\n\nFour-week roadmap:\nWeek 1: Advanced Excel & Intermediate SQL. Master advanced Excel features including XLOOKUP, INDEX/MATCH, advanced Pivot Tables, and data validation. Deepen SQL proficiency by practicing complex multi-table JOINs, GROUP BY aggregations, window functions (ROW_NUMBER, RANK), and subqueries on platforms like LeetCode or HackerRank. Deliverables: A clean Excel-based summary report with dynamic charts, and 15 solved intermediate SQL coding challenges.\nWeek 2: Data Visualization with Power BI. Learn Power BI Desktop, data modeling, Power Query for data transformation, DAX basics (calculated columns and measures), and interactive dashboard design. Deliverables: A multi-page interactive Power BI dashboard connecting to a public SQL or CSV dataset.\nWeek 3: Python Fundamentals for Data Analysis. Learn basic Python syntax, data structures (lists, dictionaries), and key data manipulation libraries: Pandas (dataframes, filtering, grouping) and NumPy. Deliverables: A Jupyter Notebook script cleaning a messy raw dataset and generating descriptive statistical summaries.\nWeek 4: Capstone Integration & Portfolio Building. Combine SQL, Excel, and visualization to solve a complete business case study. Document your workflow clearly in a GitHub repository and publish your dashboard link on LinkedIn. Deliverables: A finished end-to-end data analysis project portfolio piece ready for resume inclusion.\n\nProject recommendations:\n1. E-Commerce Sales & Customer Segmentation Dashboard: Import a transactional dataset into SQL, write queries to segment customers by lifetime value and purchasing frequency, and connect the output to Power BI to build an executive KPI dashboard.\n2. Automated Data Cleaning Pipeline (Python/Pandas): Take a raw, messy public dataset (such as Zomato restaurant ratings or Indian retail sales), write a Pandas script to handle missing values and correct data types, and export clean data ready for reporting.\n\nSources:\n[0] Skills IT Academy, Data Analyst Salary in India 2026: Fresher to Senior, https://www.skillsitacademy.com/blog/data-analyst-salary-in-india-2026-fresher-to-senior\n[1] Hexer Hire, Data Analyst Fresher Jobs in India (2026 Openings & Skill Requirements), https://hexerhire.in/blog/data-analyst-fresher-jobs-2026\n[2] Medium, Data Analyst Jobs for Freshers in India (2026): Eligibility, Skills and How to Apply, https://medium.com/@sadhviacademy/data-analyst-jobs-for-freshers-in-india-2026-eligibility-skills-and-how-to-apply-5b248ae3ecfe\n[3] Glassdoor, 33 python data analyst fresher jobs in India, December 2026, https://www.glassdoor.co.in/Job/india-python-data-analyst-fresher-jobs-SRCH_IL.0,5_IN115_KO6,33.htm\n[4] Grow AI, Data Analytics Skills That Every Fresher Must Have in 2026, https://growai.in/data-analytics-skills-that-every-fresher-must-have-in-2026"
+      },
+      "toolTrace": [
+        {
+          "requestId": "a1d36bcd-9f62-499e-a8cd-cc26d46a6217",
+          "tool": "tavily_search",
+          "timestamp": "2026-12-14T21:15:48.414Z",
+          "event": "tool_start",
+          "runId": "01a27669-653d-706a-8887-427c9f3a3890",
+          "query": "Data Analyst fresher job requirements India 2026 skills"
+        },
+        {
+          "requestId": "a1d36bcd-9f62-499e-a8cd-cc26d46a6217",
+          "tool": "tavily_search",
+          "timestamp": "2026-12-14T21:15:50.660Z",
+          "event": "tool_end",
+          "runId": "01a27669-653d-706a-8887-427c9f3a3890",
+          "query": "Data Analyst fresher job requirements India 2026 skills",
+          "resultCount": 5,
+          "urls": [
+            "https://www.skillsitacademy.com/blog/data-analyst-salary-in-india-2026-fresher-to-senior",
+            "https://hexerhire.in/blog/data-analyst-fresher-jobs-2026",
+            "https://medium.com/@sadhviacademy/data-analyst-jobs-for-freshers-in-india-2026-eligibility-skills-and-how-to-apply-5b248ae3ecfe",
+            "https://www.glassdoor.co.in/Job/india-python-data-analyst-fresher-jobs-SRCH_IL.0,5_IN115_KO6,33.htm",
+            "https://growai.in/data-analytics-skills-that-every-fresher-must-have-in-2026"
+          ]
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "Missing target role",
+      "request": {
+        "currentSkills": [],
+        "experienceLevel": "Fresher",
+        "location": "India"
+      },
+      "expectedStatus": 400,
+      "expectation": "Reject before calling Gemini or Tavily.",
+      "endpoint": "http://127.0.0.1:60681/career/analyze",
+      "mode": "live",
+      "status": 400,
+      "body": {
+        "error": "targetRole must be a non-empty string"
+      },
+      "toolTrace": [],
+      "passed": true
+    },
+    {
+      "name": "Invalid skills type",
+      "request": {
+        "targetRole": "Backend Developer",
+        "currentSkills": "JavaScript, Node.js",
+        "experienceLevel": "Fresher",
+        "location": "India"
+      },
+      "expectedStatus": 400,
+      "expectation": "Reject a string where an array is required, without calling any upstream service.",
+      "endpoint": "http://127.0.0.1:60681/career/analyze",
+      "mode": "live",
+      "status": 400,
+      "body": {
+        "error": "currentSkills must be an array of non-empty strings; an empty array is allowed"
+      },
+      "toolTrace": [],
+      "passed": true
+    },
+    {
+      "name": "Non-string skill",
+      "request": {
+        "targetRole": "Backend Developer",
+        "currentSkills": [
+          "JavaScript",
+          123
+        ],
+        "experienceLevel": "Fresher",
+        "location": "India"
+      },
+      "expectedStatus": 400,
+      "expectation": "Reject a non-string array member before any model or search invocation.",
+      "endpoint": "http://127.0.0.1:60681/career/analyze",
+      "mode": "live",
+      "status": 400,
+      "body": {
+        "error": "currentSkills must be an array of non-empty strings; an empty array is allowed"
+      },
+      "toolTrace": [],
+      "passed": true
+    },
+    {
+      "name": "Blank location",
+      "request": {
+        "targetRole": "Backend Developer",
+        "currentSkills": [
+          "JavaScript",
+          "Node.js",
+          "Express",
+          "MongoDB"
+        ],
+        "experienceLevel": "Fresher",
+        "location": "   "
+      },
+      "expectedStatus": 400,
+      "expectation": "Reject the blank location before any model or search invocation.",
+      "endpoint": "http://127.0.0.1:60681/career/analyze",
+      "mode": "live",
+      "status": 400,
+      "body": {
+        "error": "location must be a non-empty string"
+      },
+      "toolTrace": [],
+      "passed": true
+    },
+    {
+      "name": "Simulated search outage",
+      "request": {
+        "targetRole": "Backend Developer",
+        "currentSkills": [
+          "JavaScript",
+          "Node.js",
+          "Express",
+          "MongoDB"
+        ],
+        "experienceLevel": "Fresher",
+        "location": "India"
+      },
+      "expectedStatus": 502,
+      "simulatedFailure": true,
+      "expectation": "A deliberately failing replacement search tool must produce a clear 502, without fabricated market advice. This case is fault-injected, not a real Tavily outage.",
+      "endpoint": "http://127.0.0.1:60682/career/analyze",
+      "mode": "simulated_search_failure",
+      "status": 502,
+      "body": {
+        "error": "Career research could not be completed with verified search evidence. The AI or search service may be unavailable or returned insufficient evidence. Please try again."
+      },
+      "toolTrace": [
+        {
+          "requestId": "b468e9f9-4978-400d-93ac-7dfe6c730dce",
+          "tool": "tavily_search",
+          "timestamp": "2026-12-14T21:16:18.285Z",
+          "event": "tool_start",
+          "runId": "01a27669-d9ec-739c-abd7-019c233570e4",
+          "query": "backend developer fresher job requirements India 2026 Nodejs JavaScript"
+        },
+        {
+          "requestId": "b468e9f9-4978-400d-93ac-7dfe6c730dce",
+          "tool": "tavily_search",
+          "timestamp": "2026-12-14T21:16:18.286Z",
+          "event": "tool_error",
+          "runId": "01a27669-d9ec-739c-abd7-019c233570e4",
+          "status": "unknown",
+          "reason": "Research failed without an upstream HTTP status"
+        },
+        {
+          "requestId": "b468e9f9-4978-400d-93ac-7dfe6c730dce",
+          "tool": "tavily_search",
+          "timestamp": "2026-12-14T21:16:21.809Z",
+          "event": "tool_start",
+          "runId": "01a27669-e7b1-733a-8bd4-98f0820c5a75",
+          "query": "junior backend developer skills India nodejs express mongodb"
+        },
+        {
+          "requestId": "b468e9f9-4978-400d-93ac-7dfe6c730dce",
+          "tool": "tavily_search",
+          "timestamp": "2026-12-14T21:16:21.810Z",
+          "event": "tool_error",
+          "runId": "01a27669-e7b1-733a-8bd4-98f0820c5a75",
+          "status": "unknown",
+          "reason": "Research failed without an upstream HTTP status"
+        },
+        {
+          "requestId": "b468e9f9-4978-400d-93ac-7dfe6c730dce",
+          "tool": "tavily_search",
+          "timestamp": "2026-12-14T21:16:24.959Z",
+          "event": "agent_error",
+          "stage": "answer_validation",
+          "searchStarted": true,
+          "status": "unknown",
+          "reason": "Final answer failed evidence or format checks"
+        }
+      ],
+      "passed": true
+    }
+  ]
+}
