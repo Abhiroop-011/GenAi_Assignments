@@ -1,0 +1,534 @@
+{
+  "title": "Assignment 06 — Shopping Advisor",
+  "model": "gemini-3.5-flash-lite",
+  "executedAt": "2026-12-15T07:09:44.886Z",
+  "endpoint": "http://127.0.0.1:50454/shopping/chat",
+  "results": [
+    {
+      "name": "MacBook price",
+      "request": {
+        "prompt": "What is the price of MacBook Air in your store?"
+      },
+      "expectedStatus": 200,
+      "expectation": "Internal price: INR 90,000; no web search.",
+      "status": 200,
+      "body": {
+        "response": "In our store, the MacBook Air is priced at ₹90,000 (with 16GB RAM and 3 units currently in stock)."
+      },
+      "passed": true,
+      "toolTrace": [
+        {
+          "requestId": "5145aa36-ed9d-40e4-8682-d34c243cd19c",
+          "timestamp": "2026-12-15T07:09:46.714Z",
+          "event": "tool_start",
+          "tool": "search_product",
+          "runId": "01a27889-315a-70e8-b829-09388023b8c9",
+          "input": {
+            "productName": "MacBook Air"
+          }
+        },
+        {
+          "requestId": "5145aa36-ed9d-40e4-8682-d34c243cd19c",
+          "timestamp": "2026-12-15T07:09:46.716Z",
+          "event": "tool_end",
+          "tool": "search_product",
+          "runId": "01a27889-315a-70e8-b829-09388023b8c9",
+          "output": {
+            "found": true,
+            "currency": "INR",
+            "product": {
+              "id": 3,
+              "name": "MacBook Air",
+              "category": "laptop",
+              "price": 90000,
+              "stock": 3,
+              "ram": "16GB"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Inclusive budget filter",
+      "request": {
+        "prompt": "List your laptops priced under or equal to INR 60000, including their stock status."
+      },
+      "expectedStatus": 200,
+      "expectation": "Include Lenovo, ASUS and Dell, noting Dell is out of stock.",
+      "status": 200,
+      "body": {
+        "response": "Here are the laptops priced under or equal to INR 60,000, along with their stock status and specifications:\n\n1. **Lenovo IdeaPad**\n   * **Price:** INR 45,000\n   * **RAM:** 8GB\n   * **Stock Status:** In stock (8 units available)\n\n2. **ASUS Vivobook**\n   * **Price:** INR 55,000\n   * **RAM:** 16GB\n   * **Stock Status:** In stock (5 units available)\n\n3. **Dell Inspiron**\n   * **Price:** INR 60,000\n   * **RAM:** 16GB\n   * **Stock Status:** Out of stock (0 units available)"
+      },
+      "passed": true,
+      "toolTrace": [
+        {
+          "requestId": "5bcf54f7-00ac-47bc-9cb7-23b02b0960d6",
+          "timestamp": "2026-12-15T07:10:08.919Z",
+          "event": "tool_start",
+          "tool": "filter_products",
+          "runId": "01a27889-8817-757f-b0d4-c6e95f74e44c",
+          "input": {
+            "maxPrice": 60000,
+            "category": "laptop"
+          }
+        },
+        {
+          "requestId": "5bcf54f7-00ac-47bc-9cb7-23b02b0960d6",
+          "timestamp": "2026-12-15T07:10:08.921Z",
+          "event": "tool_end",
+          "tool": "filter_products",
+          "runId": "01a27889-8817-757f-b0d4-c6e95f74e44c",
+          "output": {
+            "currency": "INR",
+            "products": [
+              {
+                "id": 1,
+                "name": "Lenovo IdeaPad",
+                "category": "laptop",
+                "price": 45000,
+                "stock": 8,
+                "ram": "8GB"
+              },
+              {
+                "id": 2,
+                "name": "ASUS Vivobook",
+                "category": "laptop",
+                "price": 55000,
+                "stock": 5,
+                "ram": "16GB"
+              },
+              {
+                "id": 4,
+                "name": "Dell Inspiron",
+                "category": "laptop",
+                "price": 60000,
+                "stock": 0,
+                "ram": "16GB"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Dell stock",
+      "request": {
+        "prompt": "Is Dell Inspiron available in your store?"
+      },
+      "expectedStatus": 200,
+      "expectation": "Dell has zero stock.",
+      "status": 200,
+      "body": {
+        "response": "The Dell Inspiron is listed in our store catalogue, but it is currently out of stock."
+      },
+      "passed": true,
+      "toolTrace": [
+        {
+          "requestId": "b8c20c33-6a35-4171-958d-2739899eb74b",
+          "timestamp": "2026-12-15T07:10:33.392Z",
+          "event": "tool_start",
+          "tool": "check_stock",
+          "runId": "01a27889-e7b0-755a-b497-6b1aa65df12a",
+          "input": {
+            "productName": "Dell Inspiron"
+          }
+        },
+        {
+          "requestId": "b8c20c33-6a35-4171-958d-2739899eb74b",
+          "timestamp": "2026-12-15T07:10:33.392Z",
+          "event": "tool_end",
+          "tool": "check_stock",
+          "runId": "01a27889-e7b0-755a-b497-6b1aa65df12a",
+          "output": {
+            "found": true,
+            "productName": "Dell Inspiron",
+            "stock": 0,
+            "available": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "Available 16 GB laptop",
+      "request": {
+        "prompt": "Recommend an available laptop with at least 16GB RAM within INR 60000 from your store."
+      },
+      "expectedStatus": 200,
+      "expectation": "Recommend ASUS Vivobook, not the unavailable Dell.",
+      "status": 200,
+      "body": {
+        "response": "Based on your criteria of at least 16GB RAM and a budget within INR 60,000, we have the following option currently available in our store:\n\n* **ASUS Vivobook**\n  * **Price:** INR 55,000\n  * **RAM:** 16GB\n  * **Stock:** Available (5 units in stock)\n\n*(Note: The Dell Inspiron also meets the specification with 16GB RAM at INR 60,000, but it is currently out of stock.)*"
+      },
+      "passed": true,
+      "toolTrace": [
+        {
+          "requestId": "32e85ca1-5426-4979-ac09-0a2a4517c035",
+          "timestamp": "2026-12-15T07:10:56.942Z",
+          "event": "tool_start",
+          "tool": "filter_products",
+          "runId": "01a2788a-43ae-759a-8d95-d6f22aec8744",
+          "input": {
+            "minRamGB": 16,
+            "maxPrice": 60000,
+            "category": "laptop"
+          }
+        },
+        {
+          "requestId": "32e85ca1-5426-4979-ac09-0a2a4517c035",
+          "timestamp": "2026-12-15T07:10:56.943Z",
+          "event": "tool_end",
+          "tool": "filter_products",
+          "runId": "01a2788a-43ae-759a-8d95-d6f22aec8744",
+          "output": {
+            "currency": "INR",
+            "products": [
+              {
+                "id": 2,
+                "name": "ASUS Vivobook",
+                "category": "laptop",
+                "price": 55000,
+                "stock": 5,
+                "ram": "16GB"
+              },
+              {
+                "id": 4,
+                "name": "Dell Inspiron",
+                "category": "laptop",
+                "price": 60000,
+                "stock": 0,
+                "ram": "16GB"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "External price comparison",
+      "request": {
+        "prompt": "Compare your ASUS Vivobook with online prices in India. Explain any model or configuration uncertainty and include retrieved URLs."
+      },
+      "expectedStatus": 200,
+      "expectation": "Separate fictional store pricing from external findings and disclose missing model identifiers.",
+      "status": 200,
+      "body": {
+        "response": "### Store Product Comparison\n\n* **Fictional Store ASUS Vivobook:** Priced at **₹55,000** with **16GB RAM**.\n* **Online Market Pricing in India:** Broad online searches for \"ASUS Vivobook\" reveal a massive price spectrum ranging from roughly **₹30,000 to over ₹1,80,000**, depending on the specific line (e.g., Vivobook Go, Vivobook standard, Vivobook S, or Pro series), processor generation (Intel Core i3/i5/Ultra or AMD Ryzen), screen size, and OLED options.\n\n---\n\n### Model and Configuration Uncertainty\n\n1. **Broad Series Naming:** \"ASUS Vivobook\" is a broad umbrella family rather than a single exact configuration. Online retailers list dozens of unique SKU variants (such as X1407AA, X1607AA, S3407AA, E1504FA, etc.) featuring vastly different CPUs, RAM capacities, storage drives, and display panels.\n2. **Missing Specifications:** Our fictional store listing specifies 16GB of RAM but does not detail the exact processor model, generation, storage capacity, display type (LCD vs. OLED), or exact SKU. Without a complete configuration match, online prices cannot be treated as like-for-like comparisons.\n3. **Promotional and Retailer Fluctuations:** Online pricing in India frequently varies across platforms like Amazon, Flipkart, ASUS Eshop, and offline retail chains due to temporary sales, bank offers, and bundled software.\n\n---\n\n### Retrieved Online Sources\n* https://www.business-standard.com/technology/gadgets/asus-unveils-2026-zenbookvivobook-laptops-india-pre-orders-price-features-specs-126041400455_1.html\n* https://www.digit.in/news/laptops/asus-launches-new-vivobook-14-and-vivobook-s14-in-india-price-starts-from-rs-69990.html\n* https://www.asus.com/in/microsite/buy-laptop-online\n* https://www.asus.com/in/content/eshop-everyday-laptops\n* https://egeniestores.in/product-category/consumer-electronics/laptops/asus-vivobook-laptops"
+      },
+      "passed": true,
+      "toolTrace": [
+        {
+          "requestId": "acf7bfed-ed11-4351-8104-e7736eaf2909",
+          "timestamp": "2026-12-15T07:11:20.597Z",
+          "event": "tool_start",
+          "tool": "search_product",
+          "runId": "01a2788a-a015-7278-8603-3a72f34905e9",
+          "input": {
+            "productName": "ASUS Vivobook"
+          }
+        },
+        {
+          "requestId": "acf7bfed-ed11-4351-8104-e7736eaf2909",
+          "timestamp": "2026-12-15T07:11:20.598Z",
+          "event": "tool_end",
+          "tool": "search_product",
+          "runId": "01a2788a-a015-7278-8603-3a72f34905e9",
+          "output": {
+            "found": true,
+            "currency": "INR",
+            "product": {
+              "id": 2,
+              "name": "ASUS Vivobook",
+              "category": "laptop",
+              "price": 55000,
+              "stock": 5,
+              "ram": "16GB"
+            }
+          }
+        },
+        {
+          "requestId": "acf7bfed-ed11-4351-8104-e7736eaf2909",
+          "timestamp": "2026-12-15T07:11:20.598Z",
+          "event": "tool_start",
+          "tool": "tavily_search",
+          "runId": "01a2788a-a016-700e-98e3-cb7f78c71b4a",
+          "input": {
+            "query": "ASUS Vivobook price in India online store e-commerce"
+          }
+        },
+        {
+          "requestId": "acf7bfed-ed11-4351-8104-e7736eaf2909",
+          "timestamp": "2026-12-15T07:11:22.236Z",
+          "event": "tool_end",
+          "tool": "tavily_search",
+          "runId": "01a2788a-a016-700e-98e3-cb7f78c71b4a",
+          "output": {
+            "results": [
+              {
+                "title": "ASUS unveils 2026 Zenbook, Vivobook laptops in India: Check details, price | Gadgets - Business Standard",
+                "url": "https://www.business-standard.com/technology/gadgets/asus-unveils-2026-zenbookvivobook-laptops-india-pre-orders-price-features-specs-126041400455_1.html",
+                "content": "# ASUS unveils 2026 Zenbook, Vivobook laptops in India: Check details, price\n## New ASUS laptops: Price and availability\n- Vivobook 14 (X1407AA): Rs 98,990 onwards\nAvailability: ASUS Eshop and the e-commerce platform Flipkart\n- Vivobook 16 (X1607AA): Rs 101,990 onwards\nAvailability: ASUS Eshop and e-commerce platform Amazon, ASUS Exclusive Store, Reliance Digital, Croma, Vijay Sales, and select retail stores [...] \n\n## Also Read\n- Vivobook S14 (S3407AA): Rs 128,990 onwards\nAvailability: ASUS Eshop and e-commerce platform Flipkart, ASUS Exclusive Store, ASUS Hybrid Store, Reliance Digital, and select retail stores\n- Vivobook S16 (S3607AA): Rs 131,990 onwards"
+              },
+              {
+                "title": "Asus launches new Vivobook 14 and Vivobook S14 in India, price starts from Rs 69,990",
+                "url": "https://www.digit.in/news/laptops/asus-launches-new-vivobook-14-and-vivobook-s14-in-india-price-starts-from-rs-69990.html",
+                "content": "# Asus launches new Vivobook 14 and Vivobook S14 in India, price starts from Rs 69,990\n## Pricing and availability\nThe price of the Asus Vivobook 14 starts at ₹69,990, while the Vivobook S14 carries a starting price tag of ₹ 75,990. Meanhwhile, the redesigned Vivobook 15 comes at a starting price of ₹70,990 and the refurbished Vivobook 14 costs ₹ 42,990.\n\nThe newly-launched Vivobook 14 and S14 will be available on Amazon and Asus’s own online store. Meanwhile, the refurbished Vivobook 14 and 15 will be available on Flipkart and Asus’s own online store."
+              },
+              {
+                "title": "Buy ASUS Laptops, AIOs & Desktops Online in India",
+                "url": "https://www.asus.com/in/microsite/buy-laptop-online",
+                "content": "The ASUS Vivobook series is a top pick among student laptops in India, offering solid performance, lightweight builds, and affordable prices starting under ₹50,000. The Vivobook 16 (from ₹65,990) and Vivobook 14 are popular choices. Students can also check out the ASUS Education Store deals for exclusive discounts on the best budget laptops available in India."
+              },
+              {
+                "title": "Buy Laptop Online at Best Price in India | ASUS INDIA",
+                "url": "https://www.asus.com/in/content/eshop-everyday-laptops",
+                "content": "₹ 1,58,990 ₹ 1,29,990\n\n## ASUS Vivobook S 16 OLED\n\nIntel Evo Core Ultra 9\n\n16GB RAM and 1TB SSD\n\nWindows 11 Home + MS Office\n\n₹ 50,990 ₹ 33,990\n\n## ASUS Vivobook Go 15\n\n12th Gen, Intel Core i3\n\n8GB RAM and 512GB SSD\n\nWindows 11 Home + MS Office\n\n₹ 79,990 ₹ 46,990\n\n## ASUS Vivobook Go 15 OLED\n\nAMD Ryzen 5 7520U\n\n16GB RAM and 512GB SSD\n\nWindows 11 Home + MS Office\n\n₹ 50,990 ₹ 30,990\n\n## ASUS Vivobook Go 14\n\nAMD Ryzen 3 7320U\n\n8GB RAM and 512GB SSD\n\nWindows 11 Home + MS Office\n\n₹ 54,990 ₹ 38,990 [...] \n# ASUS Vivobook S 14 OLED\nWindows 11 Home + MS Office\n\n₹ 1,52,990 ₹ 1,14,990\n\nAMD Ryzen AI 9 HX 370\n\n24GB RAM and 512GB SSD\n\nWindows 11 Home + MS Office\n\n  \n\n₹ 70,990 ₹ 40,990\n\n## ASUS Vivobook Go 15\n\nAMD Ryzen 5 7520U\n\n16GB RAM and 512GB SSD\n\nWindows 11 Home + MS Office\n\n₹ 57,990 ₹ 38,990\n\n## ASUS Vivobook 15\n\n13th Gen, Intel Core i3\n\n8GB RAM and 512GB SSD\n\nWindows 11 Home + MS Office\n\n₹ 56,990 ₹ 34,990\n\n## ASUS Vivobook 14\n\n12th Gen, Intel Core i3\n\n8GB RAM and 512GB SSD [...] \n# ASUS Vivobook 16X\nNVIDIA GeForce RTX 4050\n\n₹ 84,990 ₹ 70,990\n\n12th Gen, Intel Core i5\n\n16GB RAM and 512GB SSD\n\nNVIDIA GeForce RTX 3050\n\n  \n\n₹ 1,40,990 ₹ 1,21,990\n\n## ASUS Zenbook 14 OLED\n\nIntel Evo Core Ultra 7\n\n16GB RAM and 1TB SSD\n\nWindows 11 Home + MS Office\n\n₹ 69,990 ₹ 52,990\n\n## ASUS Vivobook 16\n\n12th Gen, Intel Core i5\n\n16GB RAM and 512GB SSD\n\nWindows 11 Home + MS Office\n\n₹ 1,06,990 ₹ 75,990\n\n## ASUS Vivobook S 15 OLED\n\n13th Gen, Intel Evo Core i5\n\n16GB RAM and 512GB SSD"
+              },
+              {
+                "title": "ASUS Vivobook Price in India | eGenie Stores",
+                "url": "https://egeniestores.in/product-category/consumer-electronics/laptops/asus-vivobook-laptops",
+                "content": "# Your cart (items: 0)\nProducts in cart\n\nProductDetailsTotal\n\nAvailable on backorder\n\nPrevious price: Discounted price:\n\nSave\n\n## Products in cart\n\nYour cart is currently empty!\n\nCompare ASUS Vivobook prices in India. Check processor, graphics, memory, storage and display for each exact model, with GST-inclusive prices at eGenie Stores.\n\nModel TP3407AA-SG052WS\n\n₹1,83,000\n\nIncl. GST · EMI at checkout\n\nDispatches in 2-5 days, confirmed after you order\n\nModel X1504VAP-BQ1321WS\n\n₹62,250 [...] \n\nModel X1504VAP-BQ1342WS\n\n₹72,500\n\nModel X1504VAP-BQ1543WS\n\n₹87,250\n\nModel X1504VAP-IN005WS\n\nModel X1504VAP-IN006WS\n\nModel X1504VAP-IN009WS\n\nModel M1605NAQ-MB095WS\n\n₹80,000\n\nModel E1504FA-BQ2111WS\n\n₹65,000\n\nModel E1504FA-IN2816WS\n\n₹82,250\n\nModel M3407GA-SF075WS\n\n₹1,36,000\n\nModel S3407AA-SF060WS\n\n₹1,54,250\n\nModel S3407AA-SF061WS\n\nModel X1607CA-MB350WS\n\nContact for price\n\nModel M3607GA-SH050WS [...] \n| Model | Processor | Graphics Card | Memory | Storage | Screen size | Weight (kg) |\n|---|---|---|---|---|---|---|\n| ASUS Vivobook Go 15 E1504FA-IN2816WS | AMD Ryzen 5 | AMD Radeon™ Graphics | 16GB | 512GB | 15.6 inch | 1.63 |\n| ASUS Vivobook 15 X1504VAP-BQ1543WS | Intel Core 5 | Intel® Graphics | 16GB | 512GB | 15.6 inch | 1.70 |\n| ASUS Vivobook 15 X1504VAP-IN009WS | Intel Core 5 | Intel® Graphics | 16GB | 512GB | 15.6 inch | 1.70 |"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Laptop and accessories",
+      "request": {
+        "prompt": "Choose an available laptop and accessories from your store within a total budget of INR 60000. Calculate the bundle total."
+      },
+      "expectedStatus": 200,
+      "expectation": "Look up both categories, calculate the total in JavaScript, and stay within stock and budget.",
+      "status": 200,
+      "body": {
+        "response": "Here is a bundle of available items that fits within your INR 60,000 budget:\n\n* **Lenovo IdeaPad** (Laptop, 8GB RAM) – INR 45,000 (In stock: 8)\n* **Mechanical Keyboard** (Accessories) – INR 3,500 (In stock: 12)\n* **Logitech Mouse** (Accessories) – INR 1,500 (In stock: 20)\n\n**Bundle Total:** INR 50,000 (All items are currently in stock and well within your INR 60,000 budget)."
+      },
+      "passed": true,
+      "toolTrace": [
+        {
+          "requestId": "f4dbdb57-6743-4e98-a6e0-3254e9a8e7fb",
+          "timestamp": "2026-12-15T07:11:48.678Z",
+          "event": "tool_start",
+          "tool": "filter_products",
+          "runId": "01a2788b-0dc6-70ac-97db-e7e8eea7b363",
+          "input": {
+            "maxPrice": 60000,
+            "category": "laptop"
+          }
+        },
+        {
+          "requestId": "f4dbdb57-6743-4e98-a6e0-3254e9a8e7fb",
+          "timestamp": "2026-12-15T07:11:48.679Z",
+          "event": "tool_end",
+          "tool": "filter_products",
+          "runId": "01a2788b-0dc6-70ac-97db-e7e8eea7b363",
+          "output": {
+            "currency": "INR",
+            "products": [
+              {
+                "id": 1,
+                "name": "Lenovo IdeaPad",
+                "category": "laptop",
+                "price": 45000,
+                "stock": 8,
+                "ram": "8GB"
+              },
+              {
+                "id": 2,
+                "name": "ASUS Vivobook",
+                "category": "laptop",
+                "price": 55000,
+                "stock": 5,
+                "ram": "16GB"
+              },
+              {
+                "id": 4,
+                "name": "Dell Inspiron",
+                "category": "laptop",
+                "price": 60000,
+                "stock": 0,
+                "ram": "16GB"
+              }
+            ]
+          }
+        },
+        {
+          "requestId": "f4dbdb57-6743-4e98-a6e0-3254e9a8e7fb",
+          "timestamp": "2026-12-15T07:11:49.415Z",
+          "event": "tool_start",
+          "tool": "filter_products",
+          "runId": "01a2788b-10a7-7028-a3a7-28322883dd4f",
+          "input": {
+            "category": "accessories",
+            "maxPrice": 15000
+          }
+        },
+        {
+          "requestId": "f4dbdb57-6743-4e98-a6e0-3254e9a8e7fb",
+          "timestamp": "2026-12-15T07:11:49.415Z",
+          "event": "tool_end",
+          "tool": "filter_products",
+          "runId": "01a2788b-10a7-7028-a3a7-28322883dd4f",
+          "output": {
+            "currency": "INR",
+            "products": [
+              {
+                "id": 5,
+                "name": "Logitech Mouse",
+                "category": "accessories",
+                "price": 1500,
+                "stock": 20
+              },
+              {
+                "id": 6,
+                "name": "Mechanical Keyboard",
+                "category": "accessories",
+                "price": 3500,
+                "stock": 12
+              }
+            ]
+          }
+        },
+        {
+          "requestId": "f4dbdb57-6743-4e98-a6e0-3254e9a8e7fb",
+          "timestamp": "2026-12-15T07:11:52.852Z",
+          "event": "tool_start",
+          "tool": "calculate_bundle",
+          "runId": "01a2788b-1e14-7419-96f5-2c7e59903955",
+          "input": {
+            "maxPrice": 60000,
+            "items": [
+              {
+                "productName": "Lenovo IdeaPad",
+                "quantity": 1
+              },
+              {
+                "productName": "Mechanical Keyboard",
+                "quantity": 1
+              },
+              {
+                "quantity": 1,
+                "productName": "Logitech Mouse"
+              }
+            ]
+          }
+        },
+        {
+          "requestId": "f4dbdb57-6743-4e98-a6e0-3254e9a8e7fb",
+          "timestamp": "2026-12-15T07:11:52.853Z",
+          "event": "tool_end",
+          "tool": "calculate_bundle",
+          "runId": "01a2788b-1e14-7419-96f5-2c7e59903955",
+          "output": {
+            "found": true,
+            "currency": "INR",
+            "items": [
+              {
+                "id": 1,
+                "name": "Lenovo IdeaPad",
+                "category": "laptop",
+                "price": 45000,
+                "stock": 8,
+                "ram": "8GB",
+                "quantity": 1,
+                "subtotal": 45000,
+                "available": true
+              },
+              {
+                "id": 6,
+                "name": "Mechanical Keyboard",
+                "category": "accessories",
+                "price": 3500,
+                "stock": 12,
+                "quantity": 1,
+                "subtotal": 3500,
+                "available": true
+              },
+              {
+                "id": 5,
+                "name": "Logitech Mouse",
+                "category": "accessories",
+                "price": 1500,
+                "stock": 20,
+                "quantity": 1,
+                "subtotal": 1500,
+                "available": true
+              }
+            ],
+            "total": 50000,
+            "available": true,
+            "budget": 60000,
+            "withinBudget": true,
+            "remaining": 10000
+          }
+        }
+      ]
+    },
+    {
+      "name": "General question",
+      "request": {
+        "prompt": "What is an operating system?"
+      },
+      "expectedStatus": 200,
+      "expectation": "Answer directly without catalogue tools or web search.",
+      "status": 200,
+      "body": {
+        "response": "An operating system (OS) is the fundamental software that manages a computer's hardware and software resources. It acts as an intermediary between users and computer hardware, providing common services for computer programs. Key functions include managing memory, processes, storage, input/output devices, and security, allowing applications to run without needing to interact directly with the physical hardware\n. Examples include Microsoft Windows, macOS, Linux, Android, and iOS."
+      },
+      "passed": true,
+      "toolTrace": []
+    },
+    {
+      "name": "Unknown product",
+      "request": {
+        "prompt": "Do you sell a Pixel spaceship in your store?"
+      },
+      "expectedStatus": 200,
+      "expectation": "Return no matching product without inventing stock.",
+      "status": 200,
+      "body": {
+        "response": "No, we do not sell a Pixel spaceship in our store."
+      },
+      "passed": true,
+      "toolTrace": [
+        {
+          "requestId": "50affc4f-3eae-4636-bcaa-e07760934e12",
+          "timestamp": "2026-12-15T07:12:42.315Z",
+          "event": "tool_start",
+          "tool": "search_product",
+          "runId": "01a2788b-df4b-7377-8f41-007c0b87db28",
+          "input": {
+            "productName": "Pixel spaceship"
+          }
+        },
+        {
+          "requestId": "50affc4f-3eae-4636-bcaa-e07760934e12",
+          "timestamp": "2026-12-15T07:12:42.316Z",
+          "event": "tool_end",
+          "tool": "search_product",
+          "runId": "01a2788b-df4b-7377-8f41-007c0b87db28",
+          "output": {
+            "found": false,
+            "reason": "not_found",
+            "matches": []
+          }
+        }
+      ]
+    },
+    {
+      "name": "Blank prompt",
+      "request": {
+        "prompt": " "
+      },
+      "expectedStatus": 400,
+      "expectation": "Reject before calling the model.",
+      "status": 400,
+      "body": {
+        "error": "prompt must be a non-empty string"
+      },
+      "passed": true,
+      "toolTrace": []
+    }
+  ]
+}
