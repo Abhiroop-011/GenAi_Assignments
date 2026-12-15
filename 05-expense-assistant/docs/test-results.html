@@ -1,0 +1,305 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Assignment 05 — Smart Expense Assistant</title><style>body{font:16px/1.45 system-ui;margin:24px auto;padding:0 24px;max-width:1150px;background:#f4f6f8;color:#17212b}h1{font-size:26px}h2{font-size:22px}h3{font-size:16px}section{padding:22px;background:white;border:1px solid #d4dce4;border-radius:10px;margin-top:20px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#eef2f6;padding:14px;font:14px/1.5 Consolas,monospace}select{font:inherit;padding:6px}[hidden]{display:none!important}</style><h1>Assignment 05 — Smart Expense Assistant</h1><p>Recorded: 2026-12-15T06:26:54.592Z<br>Model: gemini-3.5-flash-lite<br>9 cases recorded; 9 passed, 0 failed.</p><label>Show case: <select id="case"><option value="">All cases</option><option value="1">1. Total spending</option><option value="2">2. Food spending</option><option value="3">3. Highest category</option><option value="4">4. Remaining budget</option><option value="5">5. Proposed purchase</option><option value="6">6. Savings suggestions</option><option value="7">7. Unknown category</option><option value="8">8. Combined question</option><option value="9">9. Missing prompt</option></select></label><section data-case="1"><h2>1. Total spending — PASS</h2><p>HTTP 200 (expected 200)<br>POST http://127.0.0.1:51096/expenses/chat</p><h3>Request</h3><pre>{
+  &quot;prompt&quot;: &quot;How much have I spent this month?&quot;
+}</pre><h3>Actual response</h3><pre>You have spent ₹13,500 this month.</pre><p><strong>Expected:</strong> Report INR 13,500 from the total tool.</p><details><summary>Tool executions (2)</summary><pre>[
+  {
+    &quot;requestId&quot;: &quot;7140e736-7210-491f-997c-9c0d88be755d&quot;,
+    &quot;timestamp&quot;: &quot;2026-12-15T06:26:58.538Z&quot;,
+    &quot;event&quot;: &quot;tool_start&quot;,
+    &quot;tool&quot;: &quot;get_total_expenses&quot;,
+    &quot;runId&quot;: &quot;01a27862-016a-702c-9218-addea6f7d847&quot;,
+    &quot;input&quot;: {}
+  },
+  {
+    &quot;requestId&quot;: &quot;7140e736-7210-491f-997c-9c0d88be755d&quot;,
+    &quot;timestamp&quot;: &quot;2026-12-15T06:26:58.542Z&quot;,
+    &quot;event&quot;: &quot;tool_end&quot;,
+    &quot;tool&quot;: &quot;get_total_expenses&quot;,
+    &quot;runId&quot;: &quot;01a27862-016a-702c-9218-addea6f7d847&quot;,
+    &quot;output&quot;: {
+      &quot;currency&quot;: &quot;INR&quot;,
+      &quot;total&quot;: 13500
+    }
+  }
+]</pre></details></section>
+<section data-case="2"><h2>2. Food spending — PASS</h2><p>HTTP 200 (expected 200)<br>POST http://127.0.0.1:51096/expenses/chat</p><h3>Request</h3><pre>{
+  &quot;prompt&quot;: &quot;How much did I spend on food?&quot;
+}</pre><h3>Actual response</h3><pre>You spent ₹2,200 on food.</pre><p><strong>Expected:</strong> Report INR 2,200 for food.</p><details><summary>Tool executions (2)</summary><pre>[
+  {
+    &quot;requestId&quot;: &quot;573839b5-f90b-4279-992d-32bcb47b2825&quot;,
+    &quot;timestamp&quot;: &quot;2026-12-15T06:27:22.265Z&quot;,
+    &quot;event&quot;: &quot;tool_start&quot;,
+    &quot;tool&quot;: &quot;get_category_expenses&quot;,
+    &quot;runId&quot;: &quot;01a27862-5e19-748f-a8dd-0b84e21c2ee9&quot;,
+    &quot;input&quot;: {
+      &quot;category&quot;: &quot;food&quot;
+    }
+  },
+  {
+    &quot;requestId&quot;: &quot;573839b5-f90b-4279-992d-32bcb47b2825&quot;,
+    &quot;timestamp&quot;: &quot;2026-12-15T06:27:22.267Z&quot;,
+    &quot;event&quot;: &quot;tool_end&quot;,
+    &quot;tool&quot;: &quot;get_category_expenses&quot;,
+    &quot;runId&quot;: &quot;01a27862-5e19-748f-a8dd-0b84e21c2ee9&quot;,
+    &quot;output&quot;: {
+      &quot;found&quot;: true,
+      &quot;category&quot;: &quot;food&quot;,
+      &quot;currency&quot;: &quot;INR&quot;,
+      &quot;total&quot;: 2200
+    }
+  }
+]</pre></details></section>
+<section data-case="3"><h2>3. Highest category — PASS</h2><p>HTTP 200 (expected 200)<br>POST http://127.0.0.1:51096/expenses/chat</p><h3>Request</h3><pre>{
+  &quot;prompt&quot;: &quot;Which category is my highest spending?&quot;
+}</pre><h3>Actual response</h3><pre>Your highest spending category is shopping at ₹5,500.</pre><p><strong>Expected:</strong> Shopping is highest at INR 5,500.</p><details><summary>Tool executions (2)</summary><pre>[
+  {
+    &quot;requestId&quot;: &quot;3d6ded5b-e0cd-4bcc-8f57-a3c79ed1b75c&quot;,
+    &quot;timestamp&quot;: &quot;2026-12-15T06:27:45.808Z&quot;,
+    &quot;event&quot;: &quot;tool_start&quot;,
+    &quot;tool&quot;: &quot;get_expense_breakdown&quot;,
+    &quot;runId&quot;: &quot;01a27862-ba0f-7058-b601-a58c2860ce77&quot;,
+    &quot;input&quot;: {}
+  },
+  {
+    &quot;requestId&quot;: &quot;3d6ded5b-e0cd-4bcc-8f57-a3c79ed1b75c&quot;,
+    &quot;timestamp&quot;: &quot;2026-12-15T06:27:45.809Z&quot;,
+    &quot;event&quot;: &quot;tool_end&quot;,
+    &quot;tool&quot;: &quot;get_expense_breakdown&quot;,
+    &quot;runId&quot;: &quot;01a27862-ba0f-7058-b601-a58c2860ce77&quot;,
+    &quot;output&quot;: {
+      &quot;currency&quot;: &quot;INR&quot;,
+      &quot;categories&quot;: [
+        {
+          &quot;category&quot;: &quot;shopping&quot;,
+          &quot;total&quot;: 5500
+        },
+        {
+          &quot;category&quot;: &quot;food&quot;,
+          &quot;total&quot;: 2200
+        },
+        {
+          &quot;category&quot;: &quot;entertainment&quot;,
+          &quot;total&quot;: 2200
+        },
+        {
+          &quot;category&quot;: &quot;travel&quot;,
+          &quot;total&quot;: 1800
+        },
+        {
+          &quot;category&quot;: &quot;utilities&quot;,
+          &quot;total&quot;: 1800
+        }
+      ],
+      &quot;highestCategories&quot;: [
+        &quot;shopping&quot;
+      ],
+      &quot;total&quot;: 13500
+    }
+  }
+]</pre></details></section>
+<section data-case="4"><h2>4. Remaining budget — PASS</h2><p>HTTP 200 (expected 200)<br>POST http://127.0.0.1:51096/expenses/chat</p><h3>Request</h3><pre>{
+  &quot;prompt&quot;: &quot;How much budget remains?&quot;
+}</pre><h3>Actual response</h3><pre>You have ₹6,500 remaining out of your ₹20,000 monthly budget.</pre><p><strong>Expected:</strong> Report INR 6,500 remaining.</p><details><summary>Tool executions (2)</summary><pre>[
+  {
+    &quot;requestId&quot;: &quot;8484072c-bc01-46da-a6b7-755a01e1d06b&quot;,
+    &quot;timestamp&quot;: &quot;2026-12-15T06:28:11.321Z&quot;,
+    &quot;event&quot;: &quot;tool_start&quot;,
+    &quot;tool&quot;: &quot;get_budget_status&quot;,
+    &quot;runId&quot;: &quot;01a27863-1db9-7436-a8a9-348910d5644f&quot;,
+    &quot;input&quot;: {}
+  },
+  {
+    &quot;requestId&quot;: &quot;8484072c-bc01-46da-a6b7-755a01e1d06b&quot;,
+    &quot;timestamp&quot;: &quot;2026-12-15T06:28:11.322Z&quot;,
+    &quot;event&quot;: &quot;tool_end&quot;,
+    &quot;tool&quot;: &quot;get_budget_status&quot;,
+    &quot;runId&quot;: &quot;01a27863-1db9-7436-a8a9-348910d5644f&quot;,
+    &quot;output&quot;: {
+      &quot;currency&quot;: &quot;INR&quot;,
+      &quot;budget&quot;: 20000,
+      &quot;total&quot;: 13500,
+      &quot;remaining&quot;: 6500,
+      &quot;overBudget&quot;: false
+    }
+  }
+]</pre></details></section>
+<section data-case="5"><h2>5. Proposed purchase — PASS</h2><p>HTTP 200 (expected 200)<br>POST http://127.0.0.1:51096/expenses/chat</p><h3>Request</h3><pre>{
+  &quot;prompt&quot;: &quot;Can I spend another INR 8000?&quot;
+}</pre><h3>Actual response</h3><pre>No, you cannot spend another INR 8,000. Your current remaining balance is INR 6,500, so this purchase would exceed your budget by INR 1,500.</pre><p><strong>Expected:</strong> Use JavaScript to calculate that this exceeds the budget by INR 1,500.</p><details><summary>Tool executions (2)</summary><pre>[
+  {
+    &quot;requestId&quot;: &quot;9ea0ec5d-c2f2-4684-a44c-8d5d70be03ac&quot;,
+    &quot;timestamp&quot;: &quot;2026-12-15T06:28:39.471Z&quot;,
+    &quot;event&quot;: &quot;tool_start&quot;,
+    &quot;tool&quot;: &quot;get_budget_status&quot;,
+    &quot;runId&quot;: &quot;01a27863-8baf-7739-9bae-db69b81dd1f2&quot;,
+    &quot;input&quot;: {
+      &quot;proposedAmount&quot;: 8000
+    }
+  },
+  {
+    &quot;requestId&quot;: &quot;9ea0ec5d-c2f2-4684-a44c-8d5d70be03ac&quot;,
+    &quot;timestamp&quot;: &quot;2026-12-15T06:28:39.472Z&quot;,
+    &quot;event&quot;: &quot;tool_end&quot;,
+    &quot;tool&quot;: &quot;get_budget_status&quot;,
+    &quot;runId&quot;: &quot;01a27863-8baf-7739-9bae-db69b81dd1f2&quot;,
+    &quot;output&quot;: {
+      &quot;currency&quot;: &quot;INR&quot;,
+      &quot;budget&quot;: 20000,
+      &quot;total&quot;: 13500,
+      &quot;remaining&quot;: 6500,
+      &quot;overBudget&quot;: false,
+      &quot;proposedAmount&quot;: 8000,
+      &quot;remainingAfterPurchase&quot;: -1500,
+      &quot;exceedsBudgetBy&quot;: 1500,
+      &quot;withinBudget&quot;: false
+    }
+  }
+]</pre></details></section>
+<section data-case="6"><h2>6. Savings suggestions — PASS</h2><p>HTTP 200 (expected 200)<br>POST http://127.0.0.1:51096/expenses/chat</p><h3>Request</h3><pre>{
+  &quot;prompt&quot;: &quot;How can I reduce expenses?&quot;
+}</pre><h3>Actual response</h3><pre>Based on your current expense breakdown, your highest spending is in the **shopping** category (₹5,500). 
+
+As a suggestion, you could review your shopping purchases to see where you might cut back, as this is your largest area of expenditure. Your other categories (food at ₹2,200, entertainment at ₹2,200, travel at ₹1,800, and utilities at ₹1,800) are lower, but you can also look for minor savings there depending on your priorities.</pre><p><strong>Expected:</strong> Ground suggestions in the actual breakdown.</p><details><summary>Tool executions (2)</summary><pre>[
+  {
+    &quot;requestId&quot;: &quot;c895412e-139f-47eb-b848-1678c1f72078&quot;,
+    &quot;timestamp&quot;: &quot;2026-12-15T06:29:05.684Z&quot;,
+    &quot;event&quot;: &quot;tool_start&quot;,
+    &quot;tool&quot;: &quot;get_expense_breakdown&quot;,
+    &quot;runId&quot;: &quot;01a27863-f213-7444-a880-5cc5437486ae&quot;,
+    &quot;input&quot;: {}
+  },
+  {
+    &quot;requestId&quot;: &quot;c895412e-139f-47eb-b848-1678c1f72078&quot;,
+    &quot;timestamp&quot;: &quot;2026-12-15T06:29:05.685Z&quot;,
+    &quot;event&quot;: &quot;tool_end&quot;,
+    &quot;tool&quot;: &quot;get_expense_breakdown&quot;,
+    &quot;runId&quot;: &quot;01a27863-f213-7444-a880-5cc5437486ae&quot;,
+    &quot;output&quot;: {
+      &quot;currency&quot;: &quot;INR&quot;,
+      &quot;categories&quot;: [
+        {
+          &quot;category&quot;: &quot;shopping&quot;,
+          &quot;total&quot;: 5500
+        },
+        {
+          &quot;category&quot;: &quot;food&quot;,
+          &quot;total&quot;: 2200
+        },
+        {
+          &quot;category&quot;: &quot;entertainment&quot;,
+          &quot;total&quot;: 2200
+        },
+        {
+          &quot;category&quot;: &quot;travel&quot;,
+          &quot;total&quot;: 1800
+        },
+        {
+          &quot;category&quot;: &quot;utilities&quot;,
+          &quot;total&quot;: 1800
+        }
+      ],
+      &quot;highestCategories&quot;: [
+        &quot;shopping&quot;
+      ],
+      &quot;total&quot;: 13500
+    }
+  }
+]</pre></details></section>
+<section data-case="7"><h2>7. Unknown category — PASS</h2><p>HTTP 200 (expected 200)<br>POST http://127.0.0.1:51096/expenses/chat</p><h3>Request</h3><pre>{
+  &quot;prompt&quot;: &quot;How much did I spend on rent?&quot;
+}</pre><h3>Actual response</h3><pre>No expenses are recorded for rent.</pre><p><strong>Expected:</strong> Say rent is not a recorded category.</p><details><summary>Tool executions (2)</summary><pre>[
+  {
+    &quot;requestId&quot;: &quot;0d6916e3-e812-484f-bf44-664f7f2f3d2b&quot;,
+    &quot;timestamp&quot;: &quot;2026-12-15T06:29:28.210Z&quot;,
+    &quot;event&quot;: &quot;tool_start&quot;,
+    &quot;tool&quot;: &quot;get_category_expenses&quot;,
+    &quot;runId&quot;: &quot;01a27864-4a12-741a-b62e-c20b1c36ca48&quot;,
+    &quot;input&quot;: {
+      &quot;category&quot;: &quot;rent&quot;
+    }
+  },
+  {
+    &quot;requestId&quot;: &quot;0d6916e3-e812-484f-bf44-664f7f2f3d2b&quot;,
+    &quot;timestamp&quot;: &quot;2026-12-15T06:29:28.211Z&quot;,
+    &quot;event&quot;: &quot;tool_end&quot;,
+    &quot;tool&quot;: &quot;get_category_expenses&quot;,
+    &quot;runId&quot;: &quot;01a27864-4a12-741a-b62e-c20b1c36ca48&quot;,
+    &quot;output&quot;: {
+      &quot;found&quot;: false,
+      &quot;category&quot;: &quot;rent&quot;,
+      &quot;message&quot;: &quot;No expenses are recorded for this category.&quot;
+    }
+  }
+]</pre></details></section>
+<section data-case="8"><h2>8. Combined question — PASS</h2><p>HTTP 200 (expected 200)<br>POST http://127.0.0.1:51096/expenses/chat</p><h3>Request</h3><pre>{
+  &quot;prompt&quot;: &quot;Where am I spending the most, and how much budget is left?&quot;
+}</pre><h3>Actual response</h3><pre>You are spending the most on shopping (₹5,500). There is ₹6,500 left in your budget.</pre><p><strong>Expected:</strong> Use multiple tools for shopping spending and the remaining budget.</p><details><summary>Tool executions (4)</summary><pre>[
+  {
+    &quot;requestId&quot;: &quot;21083707-3ecd-4f7a-9308-b651be087c7e&quot;,
+    &quot;timestamp&quot;: &quot;2026-12-15T06:29:52.587Z&quot;,
+    &quot;event&quot;: &quot;tool_start&quot;,
+    &quot;tool&quot;: &quot;get_expense_breakdown&quot;,
+    &quot;runId&quot;: &quot;01a27864-a94b-76aa-9785-e8bc9dfe8b0e&quot;,
+    &quot;input&quot;: {}
+  },
+  {
+    &quot;requestId&quot;: &quot;21083707-3ecd-4f7a-9308-b651be087c7e&quot;,
+    &quot;timestamp&quot;: &quot;2026-12-15T06:29:52.587Z&quot;,
+    &quot;event&quot;: &quot;tool_start&quot;,
+    &quot;tool&quot;: &quot;get_budget_status&quot;,
+    &quot;runId&quot;: &quot;01a27864-a94b-76aa-9785-ecc9b1a7e85b&quot;,
+    &quot;input&quot;: {}
+  },
+  {
+    &quot;requestId&quot;: &quot;21083707-3ecd-4f7a-9308-b651be087c7e&quot;,
+    &quot;timestamp&quot;: &quot;2026-12-15T06:29:52.589Z&quot;,
+    &quot;event&quot;: &quot;tool_end&quot;,
+    &quot;tool&quot;: &quot;get_expense_breakdown&quot;,
+    &quot;runId&quot;: &quot;01a27864-a94b-76aa-9785-e8bc9dfe8b0e&quot;,
+    &quot;output&quot;: {
+      &quot;currency&quot;: &quot;INR&quot;,
+      &quot;categories&quot;: [
+        {
+          &quot;category&quot;: &quot;shopping&quot;,
+          &quot;total&quot;: 5500
+        },
+        {
+          &quot;category&quot;: &quot;food&quot;,
+          &quot;total&quot;: 2200
+        },
+        {
+          &quot;category&quot;: &quot;entertainment&quot;,
+          &quot;total&quot;: 2200
+        },
+        {
+          &quot;category&quot;: &quot;travel&quot;,
+          &quot;total&quot;: 1800
+        },
+        {
+          &quot;category&quot;: &quot;utilities&quot;,
+          &quot;total&quot;: 1800
+        }
+      ],
+      &quot;highestCategories&quot;: [
+        &quot;shopping&quot;
+      ],
+      &quot;total&quot;: 13500
+    }
+  },
+  {
+    &quot;requestId&quot;: &quot;21083707-3ecd-4f7a-9308-b651be087c7e&quot;,
+    &quot;timestamp&quot;: &quot;2026-12-15T06:29:52.589Z&quot;,
+    &quot;event&quot;: &quot;tool_end&quot;,
+    &quot;tool&quot;: &quot;get_budget_status&quot;,
+    &quot;runId&quot;: &quot;01a27864-a94b-76aa-9785-ecc9b1a7e85b&quot;,
+    &quot;output&quot;: {
+      &quot;currency&quot;: &quot;INR&quot;,
+      &quot;budget&quot;: 20000,
+      &quot;total&quot;: 13500,
+      &quot;remaining&quot;: 6500,
+      &quot;overBudget&quot;: false
+    }
+  }
+]</pre></details></section>
+<section data-case="9"><h2>9. Missing prompt — PASS</h2><p>HTTP 400 (expected 400)<br>POST http://127.0.0.1:51096/expenses/chat</p><h3>Request</h3><pre>{}</pre><h3>Actual response</h3><pre>{
+  &quot;error&quot;: &quot;prompt must be a non-empty string&quot;
+}</pre><p><strong>Expected:</strong> Reject before calling the model.</p><details><summary>Tool executions (0)</summary><pre>[]</pre></details></section><script>const select=document.getElementById("case");select.value=new URLSearchParams(location.search).get("case")||"";function show(){document.querySelectorAll("section").forEach(section=>{section.hidden=Boolean(select.value)&&section.dataset.case!==select.value;});}select.addEventListener("change",show);show();</script></html>

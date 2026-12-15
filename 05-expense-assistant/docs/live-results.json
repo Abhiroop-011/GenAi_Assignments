@@ -1,0 +1,408 @@
+{
+  "title": "Assignment 05 — Smart Expense Assistant",
+  "model": "gemini-3.5-flash-lite",
+  "executedAt": "2026-12-15T06:26:54.592Z",
+  "endpoint": "http://127.0.0.1:51096/expenses/chat",
+  "results": [
+    {
+      "name": "Total spending",
+      "request": {
+        "prompt": "How much have I spent this month?"
+      },
+      "expectedStatus": 200,
+      "expectation": "Report INR 13,500 from the total tool.",
+      "status": 200,
+      "body": {
+        "response": "You have spent ₹13,500 this month."
+      },
+      "passed": true,
+      "toolTrace": [
+        {
+          "requestId": "7140e736-7210-491f-997c-9c0d88be755d",
+          "timestamp": "2026-12-15T06:26:58.538Z",
+          "event": "tool_start",
+          "tool": "get_total_expenses",
+          "runId": "01a27862-016a-702c-9218-addea6f7d847",
+          "input": {}
+        },
+        {
+          "requestId": "7140e736-7210-491f-997c-9c0d88be755d",
+          "timestamp": "2026-12-15T06:26:58.542Z",
+          "event": "tool_end",
+          "tool": "get_total_expenses",
+          "runId": "01a27862-016a-702c-9218-addea6f7d847",
+          "output": {
+            "currency": "INR",
+            "total": 13500
+          }
+        }
+      ]
+    },
+    {
+      "name": "Food spending",
+      "request": {
+        "prompt": "How much did I spend on food?"
+      },
+      "expectedStatus": 200,
+      "expectation": "Report INR 2,200 for food.",
+      "status": 200,
+      "body": {
+        "response": "You spent ₹2,200 on food."
+      },
+      "passed": true,
+      "toolTrace": [
+        {
+          "requestId": "573839b5-f90b-4279-992d-32bcb47b2825",
+          "timestamp": "2026-12-15T06:27:22.265Z",
+          "event": "tool_start",
+          "tool": "get_category_expenses",
+          "runId": "01a27862-5e19-748f-a8dd-0b84e21c2ee9",
+          "input": {
+            "category": "food"
+          }
+        },
+        {
+          "requestId": "573839b5-f90b-4279-992d-32bcb47b2825",
+          "timestamp": "2026-12-15T06:27:22.267Z",
+          "event": "tool_end",
+          "tool": "get_category_expenses",
+          "runId": "01a27862-5e19-748f-a8dd-0b84e21c2ee9",
+          "output": {
+            "found": true,
+            "category": "food",
+            "currency": "INR",
+            "total": 2200
+          }
+        }
+      ]
+    },
+    {
+      "name": "Highest category",
+      "request": {
+        "prompt": "Which category is my highest spending?"
+      },
+      "expectedStatus": 200,
+      "expectation": "Shopping is highest at INR 5,500.",
+      "status": 200,
+      "body": {
+        "response": "Your highest spending category is shopping at ₹5,500."
+      },
+      "passed": true,
+      "toolTrace": [
+        {
+          "requestId": "3d6ded5b-e0cd-4bcc-8f57-a3c79ed1b75c",
+          "timestamp": "2026-12-15T06:27:45.808Z",
+          "event": "tool_start",
+          "tool": "get_expense_breakdown",
+          "runId": "01a27862-ba0f-7058-b601-a58c2860ce77",
+          "input": {}
+        },
+        {
+          "requestId": "3d6ded5b-e0cd-4bcc-8f57-a3c79ed1b75c",
+          "timestamp": "2026-12-15T06:27:45.809Z",
+          "event": "tool_end",
+          "tool": "get_expense_breakdown",
+          "runId": "01a27862-ba0f-7058-b601-a58c2860ce77",
+          "output": {
+            "currency": "INR",
+            "categories": [
+              {
+                "category": "shopping",
+                "total": 5500
+              },
+              {
+                "category": "food",
+                "total": 2200
+              },
+              {
+                "category": "entertainment",
+                "total": 2200
+              },
+              {
+                "category": "travel",
+                "total": 1800
+              },
+              {
+                "category": "utilities",
+                "total": 1800
+              }
+            ],
+            "highestCategories": [
+              "shopping"
+            ],
+            "total": 13500
+          }
+        }
+      ]
+    },
+    {
+      "name": "Remaining budget",
+      "request": {
+        "prompt": "How much budget remains?"
+      },
+      "expectedStatus": 200,
+      "expectation": "Report INR 6,500 remaining.",
+      "status": 200,
+      "body": {
+        "response": "You have ₹6,500 remaining out of your ₹20,000 monthly budget."
+      },
+      "passed": true,
+      "toolTrace": [
+        {
+          "requestId": "8484072c-bc01-46da-a6b7-755a01e1d06b",
+          "timestamp": "2026-12-15T06:28:11.321Z",
+          "event": "tool_start",
+          "tool": "get_budget_status",
+          "runId": "01a27863-1db9-7436-a8a9-348910d5644f",
+          "input": {}
+        },
+        {
+          "requestId": "8484072c-bc01-46da-a6b7-755a01e1d06b",
+          "timestamp": "2026-12-15T06:28:11.322Z",
+          "event": "tool_end",
+          "tool": "get_budget_status",
+          "runId": "01a27863-1db9-7436-a8a9-348910d5644f",
+          "output": {
+            "currency": "INR",
+            "budget": 20000,
+            "total": 13500,
+            "remaining": 6500,
+            "overBudget": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "Proposed purchase",
+      "request": {
+        "prompt": "Can I spend another INR 8000?"
+      },
+      "expectedStatus": 200,
+      "expectation": "Use JavaScript to calculate that this exceeds the budget by INR 1,500.",
+      "status": 200,
+      "body": {
+        "response": "No, you cannot spend another INR 8,000. Your current remaining balance is INR 6,500, so this purchase would exceed your budget by INR 1,500."
+      },
+      "passed": true,
+      "toolTrace": [
+        {
+          "requestId": "9ea0ec5d-c2f2-4684-a44c-8d5d70be03ac",
+          "timestamp": "2026-12-15T06:28:39.471Z",
+          "event": "tool_start",
+          "tool": "get_budget_status",
+          "runId": "01a27863-8baf-7739-9bae-db69b81dd1f2",
+          "input": {
+            "proposedAmount": 8000
+          }
+        },
+        {
+          "requestId": "9ea0ec5d-c2f2-4684-a44c-8d5d70be03ac",
+          "timestamp": "2026-12-15T06:28:39.472Z",
+          "event": "tool_end",
+          "tool": "get_budget_status",
+          "runId": "01a27863-8baf-7739-9bae-db69b81dd1f2",
+          "output": {
+            "currency": "INR",
+            "budget": 20000,
+            "total": 13500,
+            "remaining": 6500,
+            "overBudget": false,
+            "proposedAmount": 8000,
+            "remainingAfterPurchase": -1500,
+            "exceedsBudgetBy": 1500,
+            "withinBudget": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "Savings suggestions",
+      "request": {
+        "prompt": "How can I reduce expenses?"
+      },
+      "expectedStatus": 200,
+      "expectation": "Ground suggestions in the actual breakdown.",
+      "status": 200,
+      "body": {
+        "response": "Based on your current expense breakdown, your highest spending is in the **shopping** category (₹5,500). \n\nAs a suggestion, you could review your shopping purchases to see where you might cut back, as this is your largest area of expenditure. Your other categories (food at ₹2,200, entertainment at ₹2,200, travel at ₹1,800, and utilities at ₹1,800) are lower, but you can also look for minor savings there depending on your priorities."
+      },
+      "passed": true,
+      "toolTrace": [
+        {
+          "requestId": "c895412e-139f-47eb-b848-1678c1f72078",
+          "timestamp": "2026-12-15T06:29:05.684Z",
+          "event": "tool_start",
+          "tool": "get_expense_breakdown",
+          "runId": "01a27863-f213-7444-a880-5cc5437486ae",
+          "input": {}
+        },
+        {
+          "requestId": "c895412e-139f-47eb-b848-1678c1f72078",
+          "timestamp": "2026-12-15T06:29:05.685Z",
+          "event": "tool_end",
+          "tool": "get_expense_breakdown",
+          "runId": "01a27863-f213-7444-a880-5cc5437486ae",
+          "output": {
+            "currency": "INR",
+            "categories": [
+              {
+                "category": "shopping",
+                "total": 5500
+              },
+              {
+                "category": "food",
+                "total": 2200
+              },
+              {
+                "category": "entertainment",
+                "total": 2200
+              },
+              {
+                "category": "travel",
+                "total": 1800
+              },
+              {
+                "category": "utilities",
+                "total": 1800
+              }
+            ],
+            "highestCategories": [
+              "shopping"
+            ],
+            "total": 13500
+          }
+        }
+      ]
+    },
+    {
+      "name": "Unknown category",
+      "request": {
+        "prompt": "How much did I spend on rent?"
+      },
+      "expectedStatus": 200,
+      "expectation": "Say rent is not a recorded category.",
+      "status": 200,
+      "body": {
+        "response": "No expenses are recorded for rent."
+      },
+      "passed": true,
+      "toolTrace": [
+        {
+          "requestId": "0d6916e3-e812-484f-bf44-664f7f2f3d2b",
+          "timestamp": "2026-12-15T06:29:28.210Z",
+          "event": "tool_start",
+          "tool": "get_category_expenses",
+          "runId": "01a27864-4a12-741a-b62e-c20b1c36ca48",
+          "input": {
+            "category": "rent"
+          }
+        },
+        {
+          "requestId": "0d6916e3-e812-484f-bf44-664f7f2f3d2b",
+          "timestamp": "2026-12-15T06:29:28.211Z",
+          "event": "tool_end",
+          "tool": "get_category_expenses",
+          "runId": "01a27864-4a12-741a-b62e-c20b1c36ca48",
+          "output": {
+            "found": false,
+            "category": "rent",
+            "message": "No expenses are recorded for this category."
+          }
+        }
+      ]
+    },
+    {
+      "name": "Combined question",
+      "request": {
+        "prompt": "Where am I spending the most, and how much budget is left?"
+      },
+      "expectedStatus": 200,
+      "expectation": "Use multiple tools for shopping spending and the remaining budget.",
+      "status": 200,
+      "body": {
+        "response": "You are spending the most on shopping (₹5,500). There is ₹6,500 left in your budget."
+      },
+      "passed": true,
+      "toolTrace": [
+        {
+          "requestId": "21083707-3ecd-4f7a-9308-b651be087c7e",
+          "timestamp": "2026-12-15T06:29:52.587Z",
+          "event": "tool_start",
+          "tool": "get_expense_breakdown",
+          "runId": "01a27864-a94b-76aa-9785-e8bc9dfe8b0e",
+          "input": {}
+        },
+        {
+          "requestId": "21083707-3ecd-4f7a-9308-b651be087c7e",
+          "timestamp": "2026-12-15T06:29:52.587Z",
+          "event": "tool_start",
+          "tool": "get_budget_status",
+          "runId": "01a27864-a94b-76aa-9785-ecc9b1a7e85b",
+          "input": {}
+        },
+        {
+          "requestId": "21083707-3ecd-4f7a-9308-b651be087c7e",
+          "timestamp": "2026-12-15T06:29:52.589Z",
+          "event": "tool_end",
+          "tool": "get_expense_breakdown",
+          "runId": "01a27864-a94b-76aa-9785-e8bc9dfe8b0e",
+          "output": {
+            "currency": "INR",
+            "categories": [
+              {
+                "category": "shopping",
+                "total": 5500
+              },
+              {
+                "category": "food",
+                "total": 2200
+              },
+              {
+                "category": "entertainment",
+                "total": 2200
+              },
+              {
+                "category": "travel",
+                "total": 1800
+              },
+              {
+                "category": "utilities",
+                "total": 1800
+              }
+            ],
+            "highestCategories": [
+              "shopping"
+            ],
+            "total": 13500
+          }
+        },
+        {
+          "requestId": "21083707-3ecd-4f7a-9308-b651be087c7e",
+          "timestamp": "2026-12-15T06:29:52.589Z",
+          "event": "tool_end",
+          "tool": "get_budget_status",
+          "runId": "01a27864-a94b-76aa-9785-ecc9b1a7e85b",
+          "output": {
+            "currency": "INR",
+            "budget": 20000,
+            "total": 13500,
+            "remaining": 6500,
+            "overBudget": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "Missing prompt",
+      "request": {},
+      "expectedStatus": 400,
+      "expectation": "Reject before calling the model.",
+      "status": 400,
+      "body": {
+        "error": "prompt must be a non-empty string"
+      },
+      "passed": true,
+      "toolTrace": []
+    }
+  ]
+}
